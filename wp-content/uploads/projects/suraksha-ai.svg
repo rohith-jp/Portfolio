@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#141418"/>
+  <rect x="28" y="24" width="744" height="56" rx="12" fill="#1d1d24" stroke="#2f2f39"/>
+  <text x="52" y="58" fill="#ffffff" font-family="system-ui,sans-serif" font-size="18" font-weight="700">SurakshaAI — Cyber Fraud Portal</text>
+  <rect x="576" y="38" width="174" height="28" rx="14" fill="#c94a38"/>
+  <text x="594" y="56" fill="#ffffff" font-family="system-ui,sans-serif" font-size="11" font-weight="600">Top 15 · ISTE 2026</text>
+
+  <rect x="28" y="100" width="360" height="368" rx="14" fill="#1b1b21" stroke="#2f2f39"/>
+  <text x="52" y="136" fill="#f29b8e" font-family="system-ui,sans-serif" font-size="11" font-weight="700">THREAT &amp; SCAM TRIAGE</text>
+  <text x="52" y="170" fill="#ffffff" font-family="system-ui,sans-serif" font-size="20" font-weight="700">AI Fraud Awareness &amp;</text>
+  <text x="52" y="196" fill="#ffffff" font-family="system-ui,sans-serif" font-size="20" font-weight="700">Guided Reporting</text>
+  <rect x="52" y="226" width="312" height="58" rx="8" fill="#25252e"/>
+  <text x="68" y="250" fill="#f4f4f2" font-family="system-ui,sans-serif" font-size="12" font-weight="600">Phishing &amp; UPI Scam Classifier</text>
+  <text x="68" y="270" fill="#a1a1aa" font-family="system-ui,sans-serif" font-size="11">Instant risk check for suspicious messages</text>
+  <rect x="52" y="298" width="312" height="58" rx="8" fill="#25252e"/>
+  <text x="68" y="322" fill="#f4f4f2" font-family="system-ui,sans-serif" font-size="12" font-weight="600">One-Click Incident Checklist</text>
+  <text x="68" y="342" fill="#a1a1aa" font-family="system-ui,sans-serif" font-size="11">Step-by-step cybercrime reporting workflow</text>
+  <rect x="52" y="370" width="312" height="58" rx="8" fill="#261c1d" stroke="#c94a38"/>
+  <text x="68" y="394" fill="#f29b8e" font-family="system-ui,sans-serif" font-size="12" font-weight="600">Incubation Selected</text>
+  <text x="68" y="414" fill="#e4e4e7" font-family="system-ui,sans-serif" font-size="11">ISTE Hackathon 2026 Top 15 Team</text>
+
+  <rect x="410" y="100" width="362" height="368" rx="14" fill="#1b1b21" stroke="#2f2f39"/>
+  <text x="434" y="136" fill="#a1a1aa" font-family="system-ui,sans-serif" font-size="11" font-weight="700">RISK ANALYSIS PREVIEW</text>
+  <circle cx="591" cy="240" r="68" fill="none" stroke="#2f2f39" stroke-width="14"/>
+  <circle cx="591" cy="240" r="68" fill="none" stroke="#c94a38" stroke-width="14" stroke-dasharray="310 430"/>
+  <text x="556" y="246" fill="#ffffff" font-family="system-ui,sans-serif" font-size="24" font-weight="700">HIGH</text>
+  <text x="478" y="358" fill="#d4d4d8" font-family="system-ui,sans-serif" font-size="13">Suspicious payment link detected</text>
+  <text x="488" y="384" fill="#a1a1aa" font-family="system-ui,sans-serif" font-size="12">Recommended: Freeze UPI &amp; Report</text>
+</svg>

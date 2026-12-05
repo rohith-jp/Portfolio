@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#f5f4f0"/>
+  <rect x="28" y="24" width="744" height="56" rx="12" fill="#ffffff" stroke="#dcd8ce"/>
+  <text x="52" y="58" fill="#18181b" font-family="system-ui,sans-serif" font-size="18" font-weight="700">CommHub AI — Communication Hub</text>
+  <rect x="614" y="38" width="136" height="28" rx="14" fill="#c94a38"/>
+  <text x="634" y="56" fill="#ffffff" font-family="system-ui,sans-serif" font-size="11" font-weight="600">AI Workflows</text>
+
+  <rect x="28" y="100" width="220" height="368" rx="12" fill="#18181b"/>
+  <text x="48" y="136" fill="#f29b8e" font-family="system-ui,sans-serif" font-size="11" font-weight="700">CHANNELS</text>
+  <rect x="44" y="156" width="188" height="42" rx="8" fill="#c94a38"/>
+  <text x="58" y="182" fill="#ffffff" font-family="system-ui,sans-serif" font-size="12" font-weight="600">Priority Inbox</text>
+  <rect x="44" y="210" width="188" height="42" rx="8" fill="#27272f"/>
+  <text x="58" y="236" fill="#d4d4d8" font-family="system-ui,sans-serif" font-size="12">Smart Drafts</text>
+  <rect x="44" y="264" width="188" height="42" rx="8" fill="#27272f"/>
+  <text x="58" y="290" fill="#d4d4d8" font-family="system-ui,sans-serif" font-size="12">Thread Summaries</text>
+
+  <rect x="268" y="100" width="504" height="368" rx="12" fill="#ffffff" stroke="#dcd8ce"/>
+  <text x="292" y="136" fill="#18181b" font-family="system-ui,sans-serif" font-size="15" font-weight="700">Intelligent Message Workflow</text>
+  <rect x="292" y="160" width="456" height="82" rx="10" fill="#f5f4f0"/>
+  <text x="312" y="188" fill="#18181b" font-family="system-ui,sans-serif" font-size="13" font-weight="700">Context-Aware Reply Generation</text>
+  <text x="312" y="212" fill="#52525b" font-family="system-ui,sans-serif" font-size="12">Streamlines multi-thread communication with concise drafts.</text>
+  <rect x="292" y="258" width="456" height="82" rx="10" fill="#f5f4f0"/>
+  <text x="312" y="286" fill="#18181b" font-family="system-ui,sans-serif" font-size="13" font-weight="700">Automated Action Extraction</text>
+  <text x="312" y="310" fill="#52525b" font-family="system-ui,sans-serif" font-size="12">Surfaces key follow-ups and deadlines from incoming messages.</text>
+  <rect x="292" y="356" width="456" height="82" rx="10" fill="#18181b"/>
+  <text x="312" y="384" fill="#f29b8e" font-family="system-ui,sans-serif" font-size="12" font-weight="700">FAST · CLEAN · MODULAR</text>
+  <text x="312" y="408" fill="#f4f4f2" font-family="system-ui,sans-serif" font-size="12">Built for streamlined digital interactions.</text>
+</svg>

@@ -1,0 +1,2767 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    html {
+      background: #e4e4e2;
+      overflow-x: clip
+    }
+
+    body {
+      margin: 0;
+      background: #e4e4e2;
+      visibility: visible
+    }
+  </style>
+  <link rel="preload" as="font" type="font/woff2"
+    href="/wp-content/themes/dad-portfolio/dist/fonts/sporting-grotesque-400.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2"
+    href="/wp-content/themes/dad-portfolio/dist/fonts/manrope-greek-400-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2"
+    href="/wp-content/themes/dad-portfolio/dist/fonts/manrope-greek-500-normal.woff2" crossorigin>
+  <link rel="preload" as="image" href="/wp-content/themes/dad-portfolio/dist/char/opened.png">
+  <link rel="preload" as="image" href="/wp-content/themes/dad-portfolio/dist/scene/mid.webp">
+  <link rel="preload" as="image" href="/wp-content/themes/dad-portfolio/dist/scene/near-left-half-v2.webp">
+  <link rel="preload" as="image" href="/wp-content/themes/dad-portfolio/dist/scene/near-right-half-v2.webp">
+  <meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+  <link rel="alternate" href="/" hreflang="en" />
+  <link rel="alternate" href="/" hreflang="x-default" />
+  <link rel="icon" href="/wp-content/themes/dad-portfolio/assets/favicon/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="/wp-content/themes/dad-portfolio/assets/favicon/favicon-192.png" sizes="192x192"
+    type="image/png">
+  <link rel="apple-touch-icon" href="/wp-content/themes/dad-portfolio/assets/favicon/apple-touch-icon.png">
+
+  <title>Rohith JP | Computer Science Engineering Student &amp; AI / Full-Stack Developer</title>
+  <meta name="description"
+    content="Rohith Jayaprakash (Rohith JP) — B.E. Computer Science &amp; Engineering student at Easwari Engineering College (SRM Group). AI, Full-Stack Development, and Cybersecurity portfolio." />
+  <link rel="canonical" href="/" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ROHITH.JP | Rohith Jayaprakash — AI &amp; Full-Stack Developer" />
+  <meta property="og:description"
+    content="Building Intelligent Solutions. Creating Real-World Impact. B.E. CSE student at Easwari Engineering College (SRM Group)." />
+  <meta property="og:url" content="/" />
+  <meta property="og:site_name" content="ROHITH.JP" />
+  <meta property="og:image" content="/wp-content/themes/dad-portfolio/dist/og/en/home.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="/wp-content/themes/dad-portfolio/dist/og/en/home.jpg" />
+
+  <link rel='stylesheet' id='dad-0-css' href='/wp-content/themes/dad-portfolio/dist/assets/ink-button-Dw0M9vC9.css'
+    media='all' />
+
+  <style id="pin-layout-css">
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    /* Scroll progress bar */
+    .pin-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 2.5px;
+      width: 0%;
+      background: var(--shu);
+      z-index: 60;
+      pointer-events: none;
+      transition: width 80ms linear;
+    }
+
+  /* Dedicated non-overlapping 3-column header */
+  .site-header {
+    position: relative !important;
+    inset: auto !important;
+    opacity: 1 !important;
+    background: var(--paper-sky) !important;
+    backdrop-filter: none !important;
+    border-bottom: 1px solid var(--grey-300) !important;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1.25rem var(--gutter);
+  }
+  .pin-header__brand {
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+    justify-self: start;
+    line-height: 1.25;
+  }
+  .pin-header__brand strong {
+    font-family: var(--font-display);
+    font-size: 0.92rem;
+    letter-spacing: 0.04em;
+    color: var(--grey-800);
+  }
+  .pin-header__brand span {
+    font-size: 0.68rem;
+    letter-spacing: var(--label-track);
+    text-transform: uppercase;
+    color: var(--grey-600);
+  }
+  .pin-header__nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    font-size: 0.78rem;
+    letter-spacing: var(--label-track);
+    text-transform: uppercase;
+    color: var(--grey-800);
+  }
+  .pin-header__nav a:hover { color: var(--shu); }
+  .pin-header__status {
+    justify-self: end;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.72rem;
+    letter-spacing: var(--label-track);
+    text-transform: uppercase;
+    color: var(--grey-700);
+    white-space: nowrap;
+  }
+  .pin-star { color: var(--shu); font-size: 0.9rem; }
+  @media (max-width: 900px) {
+    .site-header { grid-template-columns: 1fr auto; }
+    .pin-header__nav, .pin-header__status { display: none; }
+  }
+
+    .pin-header__brand {
+      display: flex;
+      flex-direction: column;
+      gap: 0.1rem;
+      justify-self: start;
+      line-height: 1.25;
+    }
+
+    .pin-header__brand strong {
+      font-family: var(--font-display);
+      font-size: 0.92rem;
+      letter-spacing: 0.04em;
+      color: var(--grey-800);
+    }
+
+    .pin-header__brand span {
+      font-size: 0.68rem;
+      letter-spacing: var(--label-track);
+      text-transform: uppercase;
+      color: var(--grey-600);
+    }
+
+    .pin-header__nav {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 2rem;
+      font-size: 0.78rem;
+      letter-spacing: var(--label-track);
+      text-transform: uppercase;
+      color: var(--grey-800);
+    }
+
+    .pin-header__nav a:hover {
+      color: var(--shu);
+    }
+
+    .pin-header__status {
+      justify-self: end;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.72rem;
+      letter-spacing: var(--label-track);
+      text-transform: uppercase;
+      color: var(--grey-700);
+      white-space: nowrap;
+    }
+
+    .pin-star {
+      color: var(--shu);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 900px) {
+      .site-header {
+        grid-template-columns: 1fr auto;
+      }
+
+      .pin-header__nav,
+      .pin-header__status {
+        display: none;
+      }
+    }
+
+    /* Hero Poster Layout */
+    .hero.pin-hero {
+      position: relative;
+      padding: 4rem var(--gutter) 3.5rem;
+      min-height: clamp(36rem, 84svh, 54rem);
+      display: grid;
+      grid-template-columns: minmax(17rem, 26rem) 1fr minmax(15rem, 21rem);
+      align-items: end;
+      gap: 2rem;
+      overflow: hidden;
+      border-bottom: 1px solid var(--grey-300);
+    }
+
+    .pin-hero .scene,
+    .pin-hero .plane,
+    .pin-hero .scene-img,
+    .pin-hero .mist,
+    .pin-hero .hero__word {
+      opacity: 1 !important;
+    }
+
+    .pin-hero .plane {
+      will-change: transform;
+    }
+
+    .pin-hero .hero__word {
+      position: absolute;
+      left: 50%;
+      top: 2.25rem;
+      transform: translateX(-50%);
+      width: 100%;
+      max-width: calc(100vw - 2 * var(--gutter));
+      text-align: center;
+      font-size: clamp(2.8rem, 10.2vw, 9.25rem);
+      line-height: 0.92;
+      color: rgba(228, 128, 112, 0.38);
+      white-space: nowrap;
+      pointer-events: none;
+      user-select: none;
+    }
+
+    .pin-hero__center {
+      position: absolute;
+      left: 50%;
+      bottom: 0;
+      transform: translate3d(-50%, 0, 0);
+      height: min(74svh, calc(100% - 2.5rem));
+      width: auto;
+      z-index: 5;
+      pointer-events: none;
+      will-change: transform;
+    }
+
+    .pin-hero__samurai {
+      display: block;
+      height: 100%;
+      width: auto;
+      max-width: none;
+      object-fit: contain;
+      object-position: bottom center;
+      opacity: 1 !important;
+      filter: drop-shadow(0 18px 28px rgb(20 20 24 / 0.18));
+    }
+
+    /* Floating ink petals */
+    .pin-leaves {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 4;
+      overflow: hidden;
+    }
+
+    .pin-leaf {
+      position: absolute;
+      top: -32px;
+      width: 14px;
+      height: 9px;
+      border-radius: 75% 15% 75% 15%;
+      background: rgba(201, 74, 56, 0.35);
+      will-change: transform, opacity;
+    }
+
+    /* Scroll reveal */
+    .pin-rv {
+      opacity: 0;
+      transform: translate3d(0, 22px, 0);
+      transition: opacity 0.65s var(--ease), transform 0.65s var(--ease);
+    }
+
+    .pin-rv.is-in {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+
+    /* Interactive skill pills */
+    .pin-pill {
+      cursor: pointer;
+      transition: background var(--dur-half) var(--ease), color var(--dur-half) var(--ease), border-color var(--dur-half) var(--ease), transform var(--dur-half) var(--ease);
+    }
+
+    .pin-pill:hover {
+      border-color: var(--shu);
+      transform: translateY(-1px);
+    }
+
+    .pin-pill.is-selected {
+      background: var(--shu);
+      border-color: var(--shu);
+      color: #fff;
+    }
+
+    /* Project depth hover */
+    .pin-card:hover .work-depth {
+      opacity: 1;
+    }
+
+    .pin-copy-btn {
+      appearance: none;
+      border: 1px solid var(--grey-300);
+      background: var(--grey-50);
+      color: var(--grey-800);
+      border-radius: var(--r-pill);
+      padding: 0.35rem 0.85rem;
+      font-family: var(--font);
+      font-size: 0.75rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: border-color var(--dur-half) var(--ease), background var(--dur-half) var(--ease);
+    }
+
+    .pin-copy-btn:hover {
+      border-color: var(--shu);
+      background: #fff;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .pin-rv {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+
+      .pin-leaves {
+        display: none;
+      }
+    }
+
+    .hero.pin-hero .pin-hero__left,
+    .hero.pin-hero .pin-hero__right {
+      position: relative;
+      z-index: 6;
+    }
+
+    .hero.pin-hero .pin-hero__left {
+      background: linear-gradient(135deg, rgba(228, 228, 226, 0.84) 0%, rgba(228, 228, 226, 0.56) 100%);
+      backdrop-filter: blur(6px);
+      padding: 1.5rem;
+      border-radius: var(--r-card);
+      border: 1px solid rgba(201, 201, 199, 0.7);
+    }
+
+    .pin-hero__hello {
+      margin: 0 0 0.25rem;
+      font-size: 0.82rem;
+      color: var(--grey-700);
+    }
+
+    .pin-hero__name {
+      margin: 0 0 0.65rem;
+      font-family: var(--font-display);
+      font-size: clamp(2.1rem, 3.6vw, 3.1rem);
+      line-height: 1.02;
+      color: var(--grey-800);
+      text-transform: uppercase;
+    }
+
+    .pin-hero__role {
+      margin: 0 0 0.75rem;
+      font-size: 0.82rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-weight: 600;
+      color: var(--shu);
+      line-height: 1.4;
+    }
+
+    .pin-hero__bio {
+      margin: 0 0 0.9rem;
+      font-size: 0.88rem;
+      color: var(--grey-700);
+      line-height: 1.55;
+    }
+
+    .pin-hero__loc {
+      display: inline-block;
+      font-size: 0.72rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--grey-700);
+    }
+
+    .hero.pin-hero .pin-hero__right {
+      grid-column: 3;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .pin-hero__callout {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      padding: 0.9rem 1.1rem;
+      background: rgba(244, 244, 242, 0.84);
+      backdrop-filter: blur(6px);
+      border: 1px solid rgba(201, 201, 199, 0.7);
+      border-radius: var(--r-card);
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--grey-800);
+      line-height: 1.4;
+    }
+
+    .pin-hero__callout-dot {
+      color: var(--shu);
+      flex-shrink: 0;
+    }
+
+    .hero.pin-hero .pin-stats {
+      list-style: none;
+      margin: 0;
+      background: linear-gradient(135deg, rgba(228, 228, 226, 0.86) 0%, rgba(228, 228, 226, 0.58) 100%);
+      backdrop-filter: blur(6px);
+      padding: 1.25rem;
+      border-radius: var(--r-card);
+      border: 1px solid rgba(201, 201, 199, 0.7);
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .hero.pin-hero .pin-stats li {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid rgba(201, 201, 199, 0.65);
+    }
+
+    .hero.pin-hero .pin-stats li:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .pin-stats__num {
+      font-family: var(--font-display);
+      font-size: 1.65rem;
+      line-height: 1;
+      color: var(--shu);
+    }
+
+    .pin-stats__label {
+      font-size: 0.72rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--grey-600);
+      text-align: right;
+      line-height: 1.3;
+    }
+
+    .pin-hero .scene,
+    .pin-hero .plane,
+    .pin-hero .scene-img,
+    .pin-hero .mist,
+    .pin-hero .hero__word {
+      opacity: 1 !important;
+    }
+
+    .pin-hero .plane {
+      will-change: transform;
+    }
+
+    .pin-hero .hero__word {
+      position: absolute;
+      left: 50%;
+      top: 5.5rem;
+      transform: translateX(-50%);
+      font-size: clamp(4.5rem, 15vw, 14rem);
+      line-height: 0.9;
+      color: rgba(228, 128, 112, 0.35);
+      white-space: nowrap;
+      pointer-events: none;
+      user-select: none;
+    }
+
+    .pin-hero__center {
+      position: absolute;
+      left: 50%;
+      bottom: 0;
+      transform: translate3d(-50%, 0, 0);
+      height: min(74svh, calc(100% - 6.25rem));
+      width: auto;
+      z-index: 5;
+      pointer-events: none;
+      will-change: transform;
+    }
+
+    .pin-hero__samurai {
+      display: block;
+      height: 100%;
+      width: auto;
+      max-width: none;
+      object-fit: contain;
+      object-position: bottom center;
+      opacity: 1 !important;
+      filter: drop-shadow(0 18px 28px rgb(20 20 24 / 0.18));
+    }
+
+    /* Floating ink petals */
+    .pin-leaves {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 4;
+      overflow: hidden;
+    }
+
+    .pin-leaf {
+      position: absolute;
+      top: -32px;
+      width: 14px;
+      height: 9px;
+      border-radius: 75% 15% 75% 15%;
+      background: rgba(201, 74, 56, 0.35);
+      will-change: transform, opacity;
+    }
+
+    /* Scroll reveal */
+    .pin-rv {
+      opacity: 0;
+      transform: translate3d(0, 22px, 0);
+      transition: opacity 0.65s var(--ease), transform 0.65s var(--ease);
+    }
+
+    .pin-rv.is-in {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+
+    /* Interactive skill pills */
+    .pin-pill {
+      cursor: pointer;
+      transition: background var(--dur-half) var(--ease), color var(--dur-half) var(--ease), border-color var(--dur-half) var(--ease), transform var(--dur-half) var(--ease);
+    }
+
+    .pin-pill:hover {
+      border-color: var(--shu);
+      transform: translateY(-1px);
+    }
+
+    .pin-pill.is-selected {
+      background: var(--shu);
+      border-color: var(--shu);
+      color: #fff;
+    }
+
+    /* Project depth hover */
+    .pin-card:hover .work-depth {
+      opacity: 1;
+    }
+
+    .pin-copy-btn {
+      appearance: none;
+      border: 1px solid var(--grey-300);
+      background: var(--grey-50);
+      color: var(--grey-800);
+      border-radius: var(--r-pill);
+      padding: 0.35rem 0.85rem;
+      font-family: var(--font);
+      font-size: 0.75rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: border-color var(--dur-half) var(--ease), background var(--dur-half) var(--ease);
+    }
+
+    .pin-copy-btn:hover {
+      border-color: var(--shu);
+      background: #fff;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .pin-rv {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+
+      .pin-leaves {
+        display: none;
+      }
+    }
+
+    .hero.pin-hero .pin-hero__left,
+    .hero.pin-hero .pin-hero__right {
+      position: relative;
+      z-index: 6;
+    }
+
+    .hero.pin-hero .pin-hero__left {
+      background: linear-gradient(135deg, rgba(228, 228, 226, 0.84) 0%, rgba(228, 228, 226, 0.56) 100%);
+      backdrop-filter: blur(6px);
+      padding: 1.5rem;
+      border-radius: var(--r-card);
+      border: 1px solid rgba(201, 201, 199, 0.7);
+    }
+
+    .pin-hero__hello {
+      margin: 0 0 0.25rem;
+      font-size: 0.82rem;
+      color: var(--grey-700);
+    }
+
+    .pin-hero__name {
+      margin: 0 0 0.65rem;
+      font-family: var(--font-display);
+      font-size: clamp(2.1rem, 3.6vw, 3.1rem);
+      line-height: 1.02;
+      color: var(--grey-800);
+      text-transform: uppercase;
+    }
+
+    .pin-hero__role {
+      margin: 0 0 0.75rem;
+      font-size: 0.82rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-weight: 600;
+      color: var(--shu);
+      line-height: 1.4;
+    }
+
+    .pin-hero__bio {
+      margin: 0 0 0.9rem;
+      font-size: 0.88rem;
+      color: var(--grey-700);
+      line-height: 1.55;
+    }
+
+    .pin-hero__loc {
+      display: inline-block;
+      font-size: 0.72rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--grey-700);
+    }
+
+    .hero.pin-hero .pin-hero__right {
+      grid-column: 3;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .pin-hero__callout {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      padding: 0.9rem 1.1rem;
+      background: rgba(244, 244, 242, 0.84);
+      backdrop-filter: blur(6px);
+      border: 1px solid rgba(201, 201, 199, 0.7);
+      border-radius: var(--r-card);
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--grey-800);
+      line-height: 1.4;
+    }
+
+    .pin-hero__callout-dot {
+      color: var(--shu);
+      flex-shrink: 0;
+    }
+
+    .hero.pin-hero .pin-stats {
+      list-style: none;
+      margin: 0;
+      background: linear-gradient(135deg, rgba(228, 228, 226, 0.86) 0%, rgba(228, 228, 226, 0.58) 100%);
+      backdrop-filter: blur(6px);
+      padding: 1.25rem;
+      border-radius: var(--r-card);
+      border: 1px solid rgba(201, 201, 199, 0.7);
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .hero.pin-hero .pin-stats li {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid rgba(201, 201, 199, 0.65);
+    }
+
+    .hero.pin-hero .pin-stats li:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .pin-stats__num {
+      font-family: var(--font-display);
+      font-size: 1.65rem;
+      line-height: 1;
+      color: var(--shu);
+    }
+
+    .pin-stats__label {
+      font-size: 0.72rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--grey-600);
+      text-align: right;
+      line-height: 1.3;
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper-sky);
+      color: var(--grey-800);
+      font-family: var(--font);
+      font-size: var(--fs-body);
+      line-height: 1.55;
+      visibility: visible !important;
+      overflow-x: clip;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    /* Header override: keep sticky, clean, and always visible */
+    .site-header {
+      opacity: 1 !important;
+      background: rgba(228, 228, 226, 0.88);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--grey-300);
+    }
+
+    /* Hero Poster Layout */
+    .hero.pin-hero {
+      position: relative;
+      padding: 7.5rem var(--gutter) 3.5rem;
+      min-height: clamp(38rem, 88svh, 58rem);
+      display: grid;
+      grid-template-columns: minmax(17rem, 26rem) 1fr minmax(15rem, 21rem);
+      align-items: end;
+      gap: 2rem;
+      overflow: hidden;
+      border-bottom: 1px solid var(--grey-300);
+    }
+
+    .pin-hero .scene,
+    .pin-hero .plane,
+    .pin-hero .scene-img,
+    .pin-hero .mist,
+    .pin-hero .hero__word {
+      opacity: 1 !important;
+    }
+
+    .pin-hero .hero__word {
+      position: absolute;
+      left: 50%;
+      top: 5.5rem;
+      transform: translateX(-50%);
+      font-size: clamp(4.5rem, 15vw, 14rem);
+      line-height: 0.9;
+      color: rgba(228, 128, 112, 0.35);
+      white-space: nowrap;
+      pointer-events: none;
+      user-select: none;
+    }
+
+    .pin-hero__center {
+      position: absolute;
+      left: 50%;
+      bottom: 0;
+      transform: translateX(-50%);
+      width: min(32rem, 42vw);
+      z-index: 5;
+      pointer-events: none;
+    }
+
+    .pin-hero__samurai {
+      display: block;
+      width: 100%;
+      height: auto;
+      opacity: 1 !important;
+      filter: drop-shadow(0 18px 28px rgb(20 20 24 / 0.18));
+    }
+
+    .hero.pin-hero .pin-hero__left,
+    .hero.pin-hero .pin-hero__right {
+      position: relative;
+      z-index: 6;
+    }
+
+    .hero.pin-hero .pin-hero__left {
+      background: linear-gradient(135deg, rgba(228, 228, 226, 0.84) 0%, rgba(228, 228, 226, 0.56) 100%);
+      backdrop-filter: blur(6px);
+      padding: 1.5rem;
+      border-radius: var(--r-card);
+      border: 1px solid rgba(201, 201, 199, 0.7);
+    }
+
+    .pin-hero__hello {
+      margin: 0 0 0.25rem;
+      font-size: 0.82rem;
+      color: var(--grey-700);
+    }
+
+    .pin-hero__name {
+      margin: 0 0 0.65rem;
+      font-family: var(--font-display);
+      font-size: clamp(2.1rem, 3.6vw, 3.1rem);
+      line-height: 1.02;
+      color: var(--grey-800);
+      text-transform: uppercase;
+    }
+
+    .pin-hero__role {
+      margin: 0 0 0.75rem;
+      font-size: 0.82rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-weight: 600;
+      color: var(--shu);
+      line-height: 1.4;
+    }
+
+    .pin-hero__bio {
+      margin: 0 0 0.9rem;
+      font-size: 0.88rem;
+      color: var(--grey-700);
+      line-height: 1.55;
+    }
+
+    .pin-hero__loc {
+      display: inline-block;
+      font-size: 0.72rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--grey-700);
+    }
+
+    .hero.pin-hero .pin-hero__right {
+      grid-column: 3;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .pin-hero__callout {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      padding: 0.9rem 1.1rem;
+      background: rgba(244, 244, 242, 0.84);
+      backdrop-filter: blur(6px);
+      border: 1px solid rgba(201, 201, 199, 0.7);
+      border-radius: var(--r-card);
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--grey-800);
+      line-height: 1.4;
+    }
+
+    .pin-hero__callout-dot {
+      color: var(--shu);
+      flex-shrink: 0;
+    }
+
+    .hero.pin-hero .pin-stats {
+      list-style: none;
+      margin: 0;
+      background: linear-gradient(135deg, rgba(228, 228, 226, 0.86) 0%, rgba(228, 228, 226, 0.58) 100%);
+      backdrop-filter: blur(6px);
+      padding: 1.25rem;
+      border-radius: var(--r-card);
+      border: 1px solid rgba(201, 201, 199, 0.7);
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .hero.pin-hero .pin-stats li {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid rgba(201, 201, 199, 0.65);
+    }
+
+    .hero.pin-hero .pin-stats li:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .pin-stats__num {
+      font-family: var(--font-display);
+      font-size: 1.65rem;
+      line-height: 1;
+      color: var(--shu);
+    }
+
+    .pin-stats__label {
+      font-size: 0.72rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--grey-600);
+      text-align: right;
+      line-height: 1.3;
+    }
+
+    /* Explore Pages Strip */
+    .pin-routes {
+      padding: 2.25rem var(--gutter);
+      background: var(--paper-sky);
+      border-bottom: 1px solid var(--grey-300);
+    }
+
+    .pin-routes__grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .pin-route-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding: 1.15rem 1.25rem;
+      background: var(--grey-50);
+      border: 1px solid var(--grey-300);
+      border-radius: var(--r-card);
+      transition: border-color var(--dur-half) var(--ease), transform var(--dur-half) var(--ease);
+    }
+
+    .pin-route-card:hover {
+      border-color: var(--shu);
+      transform: translateY(-2px);
+    }
+
+    .pin-route-card__kicker {
+      font-size: 0.7rem;
+      letter-spacing: var(--label-track);
+      text-transform: uppercase;
+      color: var(--shu);
+    }
+
+    .pin-route-card__title {
+      margin: 0.25rem 0 0.3rem;
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      color: var(--grey-800);
+    }
+
+    .pin-route-card__desc {
+      margin: 0;
+      font-size: 0.82rem;
+      color: var(--grey-600);
+      line-height: 1.45;
+    }
+
+    .pin-route-card__go {
+      font-size: 0.75rem;
+      letter-spacing: var(--label-track);
+      text-transform: uppercase;
+      color: var(--grey-800);
+      margin-top: 0.25rem;
+    }
+
+    /* Selected Projects Grid */
+    .pin-projects {
+      padding: 3.5rem var(--gutter);
+      background: var(--paper-sky);
+      border-bottom: 1px solid var(--grey-300);
+    }
+
+    .pin-section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .pin-section-head h2 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: clamp(1.5rem, 2.6vw, 2.2rem);
+      color: var(--grey-800);
+    }
+
+    .pin-section-head__link {
+      font-size: 0.82rem;
+      letter-spacing: var(--label-track);
+      text-transform: uppercase;
+      color: var(--shu);
+      white-space: nowrap;
+    }
+
+    .pin-section-head__link:hover {
+      text-decoration: underline;
+    }
+
+    .pin-filter {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .pin-filter__btn {
+      appearance: none;
+      background: var(--grey-100);
+      border: 1px solid var(--grey-300);
+      border-radius: var(--r-pill);
+      padding: 0.42rem 0.95rem;
+      font-family: var(--font);
+      font-size: 0.75rem;
+      letter-spacing: var(--label-track);
+      text-transform: uppercase;
+      color: var(--grey-700);
+      cursor: pointer;
+      transition: background var(--dur-half) var(--ease), color var(--dur-half) var(--ease), border-color var(--dur-half) var(--ease);
+    }
+
+    .pin-filter__btn:hover {
+      border-color: var(--grey-600);
+      color: var(--grey-800);
+    }
+
+    .pin-filter__btn.is-active {
+      background: var(--grey-800);
+      border-color: var(--grey-800);
+      color: var(--grey-50);
+    }
+
+    .pin-projects__grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.5rem;
+    }
+
+    .pin-card {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      padding: 1rem;
+      background: var(--grey-50);
+      border: 1px solid var(--grey-300);
+      border-radius: var(--r-card);
+      transition: border-color var(--dur-half) var(--ease), transform var(--dur-half) var(--ease);
+    }
+
+    .pin-card:hover {
+      border-color: var(--shu);
+      transform: translateY(-2px);
+    }
+
+    .pin-card.is-hidden {
+      display: none;
+    }
+
+    .pin-card__media {
+      position: relative;
+    }
+
+    .pin-card .work-media--mock {
+      aspect-ratio: 16 / 10;
+      width: 100%;
+      margin: 0;
+      overflow: hidden;
+      background: var(--cv-box);
+      border-radius: var(--r-card);
+      border: 1px solid var(--grey-300);
+    }
+
+    .pin-card .work-media--mock>img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: var(--r-card);
+      opacity: 1 !important;
+    }
+
+    .pin-card__badge {
+      position: absolute;
+      top: 0.65rem;
+      left: 0.65rem;
+      z-index: 4;
+      padding: 0.25rem 0.6rem;
+      border-radius: var(--r-pill);
+      background: rgba(20, 20, 24, 0.82);
+      color: #f4f4f2;
+      font-size: 0.68rem;
+      letter-spacing: var(--label-track);
+      text-transform: uppercase;
+    }
+
+    .pin-card__meta {
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      align-items: start;
+      gap: 0.75rem;
+    }
+
+    .pin-card__num {
+      font-family: var(--font-display);
+      font-size: 0.85rem;
+      color: var(--shu);
+      padding-top: 0.15rem;
+    }
+
+    .pin-card__title {
+      margin: 0 0 0.2rem;
+      font-family: var(--font-display);
+      font-size: 1.08rem;
+      color: var(--grey-800);
+    }
+
+    .pin-card__cat {
+      margin: 0 0 0.35rem;
+      font-size: 0.72rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--grey-600);
+    }
+
+    .pin-card__desc {
+      margin: 0;
+      font-size: 0.84rem;
+      color: var(--grey-700);
+      line-height: 1.48;
+    }
+
+    .pin-card__arrow {
+      color: var(--grey-600);
+      transition: transform var(--dur-half) var(--ease), color var(--dur-half) var(--ease);
+    }
+
+    .pin-card:hover .pin-card__arrow {
+      transform: translateX(3px);
+      color: var(--shu);
+    }
+
+    .pin-more-strip {
+      margin-top: 1.75rem;
+      padding: 1rem 1.25rem;
+      background: var(--grey-100);
+      border: 1px solid var(--grey-300);
+      border-radius: var(--r-card);
+      font-size: 0.84rem;
+      color: var(--grey-700);
+    }
+
+    .pin-more-strip strong {
+      color: var(--grey-800);
+      margin-right: 0.35rem;
+    }
+
+    /* 3-Step Process */
+    .pin-process {
+      padding: 2.5rem var(--gutter);
+      background: var(--grey-100);
+      border-bottom: 1px solid var(--grey-300);
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.5rem;
+    }
+
+    .pin-process__step {
+      padding: 1.35rem 1.5rem;
+      background: var(--paper-sky);
+      border: 1px solid var(--grey-300);
+      border-radius: var(--r-card);
+    }
+
+    .pin-process__num {
+      font-family: var(--font-display);
+      font-size: 0.85rem;
+      color: var(--shu);
+      letter-spacing: var(--label-track);
+    }
+
+    .pin-process__step h3 {
+      margin: 0.35rem 0 0.4rem;
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      text-transform: uppercase;
+      color: var(--grey-800);
+    }
+
+    .pin-process__step p {
+      margin: 0;
+      font-size: 0.85rem;
+      color: var(--grey-600);
+      line-height: 1.5;
+    }
+
+    /* 3-Column Bento */
+    .pin-bento {
+      padding: 3.5rem var(--gutter);
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 2rem;
+      background: var(--paper-sky);
+    }
+
+    .pin-bento__col {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      padding: 1.5rem;
+      background: var(--grey-50);
+      border: 1px solid var(--grey-300);
+      border-radius: var(--r-card);
+    }
+
+    .pin-bento__h2 {
+      margin: 0 0 0.25rem;
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      color: var(--grey-800);
+    }
+
+    .pin-bento__h2 a:hover {
+      color: var(--shu);
+    }
+
+    .pin-subhead {
+      margin: 0.5rem 0 0.1rem;
+      font-size: 0.72rem;
+      letter-spacing: var(--label-track);
+      text-transform: uppercase;
+      color: var(--shu);
+      font-weight: 600;
+    }
+
+    .pin-edu-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.75rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid var(--grey-200);
+    }
+
+    .pin-edu-item h3 {
+      margin: 0 0 0.2rem;
+      font-size: 0.95rem;
+      color: var(--grey-800);
+    }
+
+    .pin-edu-item p {
+      margin: 0;
+      font-size: 0.82rem;
+      color: var(--grey-600);
+    }
+
+    .pin-edu-year {
+      font-size: 0.72rem;
+      letter-spacing: 0.04em;
+      color: var(--grey-600);
+      white-space: nowrap;
+    }
+
+    .pin-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .pin-pill {
+      padding: 0.28rem 0.65rem;
+      border-radius: var(--r-pill);
+      border: 1px solid var(--grey-300);
+      background: var(--paper-sky);
+      font-size: 0.74rem;
+      color: var(--grey-800);
+    }
+
+    .pin-certs {
+      margin: 0;
+      padding-left: 1.1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      font-size: 0.82rem;
+      color: var(--grey-700);
+    }
+
+    .pin-timeline {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+    }
+
+    .pin-timeline__item {
+      display: grid;
+      grid-template-columns: auto auto 1fr;
+      gap: 0.6rem;
+      align-items: start;
+      padding-bottom: 0.85rem;
+      border-bottom: 1px solid var(--grey-200);
+    }
+
+    .pin-timeline__item:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .pin-timeline__num {
+      font-family: var(--font-display);
+      font-size: 0.78rem;
+      color: var(--shu);
+    }
+
+    .pin-timeline__icon {
+      font-size: 0.85rem;
+      color: var(--grey-600);
+    }
+
+    .pin-timeline__body h3 {
+      margin: 0 0 0.15rem;
+      font-size: 0.94rem;
+      color: var(--grey-800);
+    }
+
+    .pin-timeline__role {
+      margin: 0 0 0.25rem;
+      font-size: 0.76rem;
+      color: var(--grey-600);
+      font-weight: 500;
+    }
+
+    .pin-timeline__desc {
+      margin: 0;
+      font-size: 0.82rem;
+      color: var(--grey-700);
+      line-height: 1.45;
+    }
+
+    .pin-quote-col {
+      justify-content: space-between;
+    }
+
+    .pin-quote__mark {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 3rem;
+      line-height: 0.8;
+      color: var(--shu);
+      margin-bottom: 0.5rem;
+    }
+
+    .pin-quote__text {
+      margin: 0 0 0.75rem;
+      font-size: 1rem;
+      line-height: 1.55;
+      color: var(--grey-800);
+    }
+
+    .pin-quote__sig {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 0.85rem;
+      color: var(--grey-600);
+    }
+
+    .pin-achievements ul {
+      margin: 0.4rem 0 0;
+      padding-left: 1.1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      font-size: 0.82rem;
+      color: var(--grey-700);
+    }
+
+    /* Contact Band */
+    .pin-contact-band {
+      padding: 3rem var(--gutter);
+      background: var(--grey-100);
+      border-top: 1px solid var(--grey-300);
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 2.5rem;
+      align-items: start;
+    }
+
+    .pin-contact-band h2 {
+      margin: 0.35rem 0 0.75rem;
+      font-family: var(--font-display);
+      font-size: clamp(1.6rem, 3vw, 2.3rem);
+      line-height: 1.1;
+      color: var(--grey-800);
+    }
+
+    .pin-contact-band p {
+      margin: 0 0 1.25rem;
+      color: var(--grey-700);
+      max-width: 34rem;
+    }
+
+    .pin-contact-band__actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+    }
+
+    .pin-msg-form {
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+      max-width: 28rem;
+    }
+
+    .pin-msg-form input,
+    .pin-msg-form textarea {
+      width: 100%;
+      padding: 0.65rem 0.85rem;
+      border: 1px solid var(--grey-300);
+      border-radius: var(--r-sharp);
+      background: var(--grey-50);
+      font-family: var(--font);
+      font-size: 0.85rem;
+      color: var(--grey-800);
+      outline: none;
+    }
+
+    .pin-msg-form input:focus,
+    .pin-msg-form textarea:focus {
+      border-color: var(--shu);
+    }
+
+    .pin-msg-form__status {
+      margin: 0.25rem 0 0;
+      font-size: 0.8rem;
+      color: var(--shu);
+      min-height: 1.2em;
+    }
+
+    @media (max-width: 1024px) {
+      .hero.pin-hero {
+        grid-template-columns: 1fr;
+        padding-top: 6rem;
+      }
+
+      .hero.pin-hero .pin-hero__right {
+        grid-column: 1;
+      }
+
+      .pin-hero__center {
+        position: relative;
+        left: auto;
+        transform: none;
+        width: min(24rem, 75vw);
+        margin: 0 auto;
+      }
+
+      .pin-projects__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .pin-bento {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .pin-process {
+        grid-template-columns: 1fr;
+      }
+
+      .pin-routes__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .pin-contact-band {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .pin-projects__grid {
+        grid-template-columns: 1fr;
+      }
+
+      .pin-routes__grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Hero Text Entrance & Character Floating */
+    @keyframes pinFadeUp {
+      from { opacity: 0; transform: translate3d(0, 18px, 0); }
+      to { opacity: 1; transform: translate3d(0, 0, 0); }
+    }
+    @keyframes pinSamuraiFloat {
+      0%, 100% { transform: translate3d(0, 0, 0); }
+      50% { transform: translate3d(0, -8px, 0); }
+    }
+    .pin-hero__left { animation: pinFadeUp 0.7s var(--ease) both; }
+    .pin-hero__right { animation: pinFadeUp 0.7s var(--ease) 0.14s both; }
+    .pin-hero__samurai { animation: pinSamuraiFloat 5.2s ease-in-out infinite; }
+
+    /* Browser / Laptop Mockup Frame for Projects */
+    .pin-laptop {
+      display: flex;
+      flex-direction: column;
+    }
+    .pin-browser {
+      border: 1px solid var(--grey-300);
+      border-radius: 12px 12px 4px 4px;
+      overflow: hidden;
+      background: var(--grey-100);
+      box-shadow: 0 12px 28px rgba(20, 20, 24, 0.08);
+    }
+    .pin-laptop__base {
+      height: 10px;
+      margin: 0 4%;
+      background: linear-gradient(180deg, #dcd9d0 0%, #c8c4b8 100%);
+      border-radius: 0 0 10px 10px;
+      border: 1px solid var(--grey-300);
+      border-top: 0;
+      position: relative;
+      box-shadow: 0 6px 14px rgba(20, 20, 24, 0.08);
+    }
+    .pin-laptop__base::before {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 0;
+      transform: translateX(-50%);
+      width: 44px;
+      height: 4px;
+      border-radius: 0 0 4px 4px;
+      background: var(--grey-400);
+    }
+    .pin-card .work-media--mock > img {
+      transition: transform 0.45s var(--ease);
+    }
+    .pin-card:hover .work-media--mock > img {
+      transform: scale(1.03);
+    }
+    .pin-card:hover {
+      box-shadow: 0 18px 36px rgba(20, 20, 24, 0.09);
+    }
+    .pin-card__details {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      margin: 0.55rem 0 0;
+      padding: 0.55rem 0.65rem;
+      background: var(--paper-sky);
+      border: 1px solid var(--grey-200);
+      border-radius: var(--r-sharp);
+      font-size: 0.76rem;
+      line-height: 1.42;
+      color: var(--grey-700);
+    }
+    .pin-card__details strong {
+      color: var(--grey-800);
+      font-weight: 600;
+    }
+    .pin-card__stack {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin-top: 0.65rem;
+    }
+    .pin-card__stack span {
+      font-size: 0.66rem;
+      letter-spacing: 0.03em;
+      padding: 0.18rem 0.5rem;
+      border-radius: var(--r-pill);
+      background: var(--grey-100);
+      border: 1px solid var(--grey-300);
+      color: var(--grey-700);
+      font-weight: 600;
+    }
+    .pin-card__actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 0.75rem;
+      padding-top: 0.65rem;
+      border-top: 1px solid var(--grey-200);
+    }
+    .pin-card__btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.38rem 0.78rem;
+      border-radius: var(--r-pill);
+      font-size: 0.7rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-weight: 600;
+      border: 1px solid var(--grey-300);
+      background: var(--paper-sky);
+      color: var(--grey-800);
+      transition: background 0.25s var(--ease), color 0.25s var(--ease), border-color 0.25s var(--ease);
+    }
+    .pin-card__btn:hover {
+      border-color: var(--grey-800);
+      background: var(--grey-800);
+      color: var(--grey-50);
+    }
+    .pin-card__btn--primary {
+      background: var(--shu);
+      border-color: var(--shu);
+      color: #ffffff;
+    }
+    .pin-card__btn--primary:hover {
+      background: #b13d2d;
+      border-color: #b13d2d;
+      color: #ffffff;
+    }
+    .pin-browser__bar {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.45rem 0.7rem;
+      background: var(--grey-100);
+      border-bottom: 1px solid var(--grey-300);
+    }
+    .pin-browser__dots {
+      display: inline-flex;
+      gap: 0.28rem;
+    }
+    .pin-browser__dots span {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--grey-400);
+    }
+    .pin-browser__dots span:first-child { background: rgba(201, 74, 56, 0.75); }
+    .pin-browser__url {
+      flex: 1;
+      font-size: 0.66rem;
+      color: var(--grey-600);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      background: var(--paper-sky);
+      padding: 0.16rem 0.5rem;
+      border-radius: 999px;
+      border: 1px solid var(--grey-200);
+    }
+    .pin-browser .work-media--mock {
+      border: 0;
+      border-radius: 0;
+    }
+    .pin-browser .work-media--mock > img {
+      border-radius: 0;
+    }
+    .pin-card__links {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      margin-top: 0.55rem;
+      font-size: 0.7rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--shu);
+      font-weight: 600;
+    }
+    .pin-card, .pin-route-card, .pin-process__step {
+      transform-style: preserve-3d;
+      will-change: transform;
+    }
+
+    /* Core Stack 3D Visual Grid */
+    .pin-tech-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.65rem;
+      margin-bottom: 0.5rem;
+    }
+    .pin-tech-tile {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.35rem;
+      padding: 0.7rem 0.45rem;
+      background: var(--paper-sky);
+      border: 1px solid var(--grey-300);
+      border-radius: var(--r-card);
+      text-align: center;
+      transition: transform 0.35s var(--ease), border-color 0.25s var(--ease), box-shadow 0.35s var(--ease);
+    }
+    .pin-tech-tile:hover {
+      transform: translateY(-3px) rotate(-2deg);
+      border-color: var(--shu);
+      box-shadow: 0 10px 20px rgba(20, 20, 24, 0.08);
+    }
+    .pin-tech-tile svg {
+      width: 28px;
+      height: 28px;
+      color: var(--grey-800);
+      transition: transform 0.35s var(--ease), color 0.25s var(--ease);
+    }
+    .pin-tech-tile:hover svg {
+      color: var(--shu);
+      transform: scale(1.08);
+    }
+    .pin-tech-tile span {
+      font-size: 0.68rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--grey-700);
+      font-weight: 600;
+    }
+
+    /* Process 3D Stage Icon */
+    .pin-process__head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .pin-process__icon {
+      width: 34px;
+      height: 34px;
+      display: grid;
+      place-items: center;
+      border-radius: 10px;
+      background: var(--grey-50);
+      border: 1px solid var(--grey-300);
+      color: var(--shu);
+      transition: transform 0.35s var(--ease);
+    }
+    .pin-process__step:hover .pin-process__icon {
+      transform: rotate(-6deg) scale(1.06);
+    }
+
+    /* Contact 3D Envelope */
+    .pin-contact-head {
+      display: flex;
+      align-items: flex-start;
+      gap: 1.15rem;
+    }
+    .pin-envelope-3d {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      display: grid;
+      place-items: center;
+      border-radius: 14px;
+      background: var(--paper-sky);
+      border: 1px solid var(--grey-300);
+      box-shadow: 0 12px 24px rgba(20, 20, 24, 0.08);
+      color: var(--shu);
+      animation: pinSamuraiFloat 4.8s ease-in-out infinite;
+      transition: transform 0.35s var(--ease);
+    }
+    .pin-envelope-3d:hover {
+      transform: rotate(-6deg) scale(1.06);
+    }
+    .pin-contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      margin-top: 1rem;
+    }
+    .pin-contact-links a {
+      font-size: 0.74rem;
+      letter-spacing: var(--label-track);
+      text-transform: uppercase;
+      padding: 0.32rem 0.75rem;
+      border: 1px solid var(--grey-300);
+      border-radius: var(--r-pill);
+      background: var(--paper-sky);
+      color: var(--grey-800);
+      transition: border-color 0.25s var(--ease), color 0.25s var(--ease);
+    }
+    .pin-contact-links a:hover {
+      border-color: var(--shu);
+      color: var(--shu);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .pin-hero__left, .pin-hero__right, .pin-hero__samurai, .pin-envelope-3d {
+        animation: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body id="top">
+  <div class="pin-progress" id="pin-progress" aria-hidden="true"></div>
+  <div class="pin-leaves" id="pin-leaves" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="pin-header__brand" href="/" aria-label="ROHITH.JP, home">
+      <strong>ROHITH.JP</strong>
+      <span>AI &amp; FULL-STACK DEVELOPER</span>
+    </a>
+    <nav class="pin-header__nav" aria-label="Main menu">
+      <a href="/en/portfolio/">Projects</a>
+      <a href="/en/skills/">Skills</a>
+      <a href="/en/profile/">Experience</a>
+      <a href="/en/contact/">Contact</a>
+    </nav>
+    <a class="pin-header__status" href="/en/contact/">
+      <span>Available for opportunities</span>
+      <span class="pin-star" aria-hidden="true">✦</span>
+    </a>
+  </header>
+  <button class="burger" id="pin-burger" type="button" aria-controls="menu" aria-expanded="false"
+    aria-label="Open menu">
+    <svg class="burger__ink" viewBox="0 0 36 24" aria-hidden="true">
+      <path class="burger__stroke burger__stroke--a"
+        d="M1 8C9 6.5 22 6.6 34.4 7.3Q35.6 7.4 35.6 8.3Q35.6 9.2 34.4 9.2C22 9.7 9 10 1.4 9.9Q.1 9.8.1 8.9Q.1 8.1 1 8Z" />
+      <path class="burger__stroke burger__stroke--b"
+        d="M12 15.6C19 14.8 26 14.9 34.5 15.4Q35.6 15.5 35.6 16.3Q35.6 17.1 34.5 17.1C26 17.6 19 17.6 12.2 17.4Q11 17.3 11 16.5Q11 15.7 12 15.6Z" />
+    </svg>
+  </button>
+  <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+    <canvas class="menu__ink" aria-hidden="true"></canvas>
+    <div class="menu__body">
+      <nav class="menu__nav" aria-label="Main menu">
+        <a class="menu__link" href="/" aria-current="page"><span class="menu__word">Home</span></a>
+        <a class="menu__link" href="/en/portfolio/"><span class="menu__word">Projects</span></a>
+        <a class="menu__link" href="/en/profile/"><span class="menu__word">Profile</span></a>
+        <a class="menu__link" href="/en/skills/"><span class="menu__word">Skills</span></a>
+      </nav>
+      <div class="menu__foot">
+        <a class="btn ink-btn btn--paper menu__cta" href="/en/contact/"><span class="ink-btn__label">Contact</span></a>
+        <a class="menu__mail link" href="mailto:rohithprakash0996@gmail.com">rohithprakash0996@gmail.com</a>
+        <span class="lang menu__lang"><span aria-current="true">EN</span></span>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- HERO: 3-column poster layout with centered flicker-free samurai -->
+    <section class="hero pin-hero">
+      <div class="scene" aria-hidden="true">
+        <div class="plane plane--sky" data-depth="3"></div>
+        <div class="plane" data-depth="7"><img class="scene-img"
+            src="/wp-content/themes/dad-portfolio/dist/scene/far.webp"
+            srcset="/wp-content/themes/dad-portfolio/dist/scene/far-w992.webp 992w, /wp-content/themes/dad-portfolio/dist/scene/far-w1184.webp 1184w, /wp-content/themes/dad-portfolio/dist/scene/far-w1584.webp 1584w, /wp-content/themes/dad-portfolio/dist/scene/far-w2000.webp 2000w, /wp-content/themes/dad-portfolio/dist/scene/far.webp 2400w"
+            sizes="100vw" alt=""></div>
+        <div class="plane" data-depth="10">
+          <div class="hero__word">PORTFOLIO<span class="hero__stop">.</span></div>
+        </div>
+        <div class="plane" data-depth="14"><img class="scene-img"
+            src="/wp-content/themes/dad-portfolio/dist/scene/mid.webp"
+            srcset="/wp-content/themes/dad-portfolio/dist/scene/mid-w992.webp 992w, /wp-content/themes/dad-portfolio/dist/scene/mid-w1184.webp 1184w, /wp-content/themes/dad-portfolio/dist/scene/mid-w1584.webp 1584w, /wp-content/themes/dad-portfolio/dist/scene/mid.webp 2400w"
+            sizes="100vw" alt="">
+          <div class="mist mist--high"></div>
+        </div>
+        <div class="plane" data-depth="20">
+          <div class="hero__word">PORTFOLIO<span class="hero__stop">.</span></div>
+        </div>
+        <div class="plane"><img class="scene-img" src="/wp-content/themes/dad-portfolio/dist/scene/mid.webp"
+            srcset="/wp-content/themes/dad-portfolio/dist/scene/mid-w992.webp 992w, /wp-content/themes/dad-portfolio/dist/scene/mid-w1184.webp 1184w, /wp-content/themes/dad-portfolio/dist/scene/mid-w1584.webp 1584w, /wp-content/themes/dad-portfolio/dist/scene/mid.webp 2400w"
+            sizes="100vw" alt="">
+          <div class="mist mist--high"></div>
+        </div>
+        <div class="plane">
+          <img class="scene-img scene-img--left"
+            src="/wp-content/themes/dad-portfolio/dist/scene/near-left-half-v2.webp"
+            srcset="/wp-content/themes/dad-portfolio/dist/scene/near-left-half-v2-w816.webp 816w, /wp-content/themes/dad-portfolio/dist/scene/near-left-half-v2-w880.webp 880w, /wp-content/themes/dad-portfolio/dist/scene/near-left-half-v2-w992.webp 992w, /wp-content/themes/dad-portfolio/dist/scene/near-left-half-v2.webp 1200w"
+            sizes="60vw" alt="">
+          <img class="scene-img scene-img--right"
+            src="/wp-content/themes/dad-portfolio/dist/scene/near-right-half-v2.webp"
+            srcset="/wp-content/themes/dad-portfolio/dist/scene/near-right-half-v2-w800.webp 800w, /wp-content/themes/dad-portfolio/dist/scene/near-right-half-v2-w880.webp 880w, /wp-content/themes/dad-portfolio/dist/scene/near-right-half-v2-w992.webp 992w, /wp-content/themes/dad-portfolio/dist/scene/near-right-half-v2.webp 1200w"
+            sizes="60vw" alt="">
+          <div class="mist mist--low"></div>
+        </div>
+        <div class="plane" data-depth="28">
+          <div class="mist mist--ground"></div>
+          <div class="mist mist--hero"></div>
+        </div>
+        <div class="plane" data-depth="36"><img class="scene-img scene-img--branch"
+            src="/wp-content/themes/dad-portfolio/dist/scene/branch-soft-v2.webp"
+            srcset="/wp-content/themes/dad-portfolio/dist/scene/branch-soft-v2-w848.webp 848w, /wp-content/themes/dad-portfolio/dist/scene/branch-soft-v2-w1104.webp 1104w, /wp-content/themes/dad-portfolio/dist/scene/branch-soft-v2-w1680.webp 1680w, /wp-content/themes/dad-portfolio/dist/scene/branch-soft-v2.webp 2400w"
+            sizes="60vw" alt=""></div>
+        <div class="scene__fog"></div>
+        <div class="scene__grain"></div>
+        <div class="scene__melt"></div>
+      </div>
+
+      <div class="pin-hero__left">
+        <p class="pin-hero__hello">Hello, I'm</p>
+        <h1 class="pin-hero__name">Rohith<br>Jayaprakash</h1>
+        <p class="pin-hero__role">Computer Science Engineering Student<br>AI &amp; Full-Stack Developer</p>
+        <p class="pin-hero__bio">I'm Rohith JP, a second-year B.E. Computer Science and Engineering student at Easwari
+          Engineering College (SRM Group). I build AI-powered applications, full-stack web platforms, and practical
+          digital solutions.</p>
+        <span class="pin-hero__loc">◎ Easwari Engineering College · SRM Group (2025–2029)</span>
+      </div>
+
+      <div class="pin-hero__center" aria-hidden="true">
+        <img class="pin-hero__samurai" src="/wp-content/themes/dad-portfolio/dist/char/opened.png" width="1286"
+          height="1404" alt="">
+      </div>
+
+      <div class="pin-hero__right">
+        <div class="pin-hero__callout">
+          <span class="pin-hero__callout-dot" aria-hidden="true">✦</span>
+          <span>Building Intelligent Solutions. Creating Real-World Impact.</span>
+        </div>
+
+        <ul class="pin-stats" aria-label="Key academic and developer metrics">
+          <li>
+            <span class="pin-stats__num">8.663</span>
+            <span class="pin-stats__label">Current B.E. CSE<br>CGPA (2nd Year)</span>
+          </li>
+          <li>
+            <span class="pin-stats__num">7</span>
+            <span class="pin-stats__label">Public GitHub<br>Repositories</span>
+          </li>
+          <li>
+            <span class="pin-stats__num">4</span>
+            <span class="pin-stats__label">Internships &amp;<br>Tech Roles</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- EXPLORE PAGES: Direct references to all portfolio routes -->
+    <section class="pin-routes" aria-label="Explore portfolio sections">
+      <div class="pin-routes__grid">
+        <a class="pin-route-card" href="/en/portfolio/">
+          <div>
+            <span class="pin-route-card__kicker">01 · /en/portfolio/</span>
+            <h2 class="pin-route-card__title">Projects</h2>
+            <p class="pin-route-card__desc">EcoCampus AI, NOVA, Career Trial Lab, Perfect-Xerox, SurakshaAI, and CommHub
+              AI.</p>
+          </div>
+          <span class="pin-route-card__go">Open Projects →</span>
+        </a>
+        <a class="pin-route-card" href="/en/profile/">
+          <div>
+            <span class="pin-route-card__kicker">02 · /en/profile/</span>
+            <h2 class="pin-route-card__title">Profile</h2>
+            <p class="pin-route-card__desc">B.E. CSE at Easwari Engineering College, internships, leadership, and
+              hackathons.</p>
+          </div>
+          <span class="pin-route-card__go">Open Profile →</span>
+        </a>
+        <a class="pin-route-card" href="/en/skills/">
+          <div>
+            <span class="pin-route-card__kicker">03 · /en/skills/</span>
+            <h2 class="pin-route-card__title">Skills</h2>
+            <p class="pin-route-card__desc">Languages, full-stack stack, AI/ML fundamentals, cybersecurity, and
+              certifications.</p>
+          </div>
+          <span class="pin-route-card__go">Open Skills →</span>
+        </a>
+        <a class="pin-route-card" href="/en/contact/">
+          <div>
+            <span class="pin-route-card__kicker">04 · /en/contact/</span>
+            <h2 class="pin-route-card__title">Contact</h2>
+            <p class="pin-route-card__desc">Direct email, GitHub, LinkedIn, LeetCode, and message composer.</p>
+          </div>
+          <span class="pin-route-card__go">Open Contact →</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- SELECTED PROJECTS: 3-column horizontal grid -->
+    <section class="pin-projects" id="erga" aria-labelledby="works-title">
+      <div class="pin-section-head">
+        <h2 id="works-title">Selected Projects</h2>
+        <a class="pin-section-head__link" href="/en/portfolio/">View All Projects <span aria-hidden="true">→</span></a>
+      </div>
+
+      <div class="pin-filter" role="tablist" aria-label="Filter projects by category">
+        <button class="pin-filter__btn is-active" type="button" data-filter="all">All (6)</button>
+        <button class="pin-filter__btn" type="button" data-filter="ai">AI &amp; ML</button>
+        <button class="pin-filter__btn" type="button" data-filter="fullstack">Full-Stack</button>
+        <button class="pin-filter__btn" type="button" data-filter="cyber">Cybersecurity</button>
+        <button class="pin-filter__btn" type="button" data-filter="python">Python</button>
+      </div>
+
+      <div class="pin-projects__grid">
+        <article class="pin-card" data-cats="all ai fullstack">
+          <div class="pin-laptop">
+            <div class="pin-browser">
+              <div class="pin-browser__bar" aria-hidden="true">
+                <span class="pin-browser__dots"><span></span><span></span><span></span></span>
+                <span class="pin-browser__url">github.com/rohith-jp/EcoCampus-AI</span>
+              </div>
+              <div class="work-media work-media--mock pin-card__media">
+                <img src="/wp-content/uploads/projects/ecocampus-ai.svg" width="800" height="500"
+                  alt="EcoCampus AI campus sustainability analytics dashboard" loading="lazy" decoding="async">
+                <span class="pin-card__badge">AI · Sustainability</span>
+              </div>
+            </div>
+            <div class="pin-laptop__base" aria-hidden="true"></div>
+          </div>
+          <div class="pin-card__meta">
+            <span class="pin-card__num">01</span>
+            <div class="pin-card__info">
+              <h3 class="pin-card__title">EcoCampus AI</h3>
+              <p class="pin-card__cat">AI / Sustainability / Full-Stack</p>
+              <p class="pin-card__desc">AI-powered sustainability platform for institutions tracking carbon, energy,
+                water, waste, and SDG goals with role-based dashboards.</p>
+              <div class="pin-card__details">
+                <span><strong>Problem:</strong> Campuses lack unified real-time visibility into resource waste and carbon footprint.</span>
+                <span><strong>Contribution:</strong> Built React + Recharts analytics dashboards, role-based views, and PDF/XLSX export flows.</span>
+              </div>
+              <div class="pin-card__stack" aria-label="Technologies used">
+                <span>React 18</span><span>Vite</span><span>Recharts</span><span>TanStack Query</span><span>Node.js</span>
+              </div>
+              <div class="pin-card__actions">
+                <a class="pin-card__btn pin-card__btn--primary" href="https://github.com/rohith-jp/EcoCampus-AI" target="_blank" rel="noopener">GitHub →</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="pin-card" data-cats="all ai python">
+          <div class="pin-laptop">
+            <div class="pin-browser">
+              <div class="pin-browser__bar" aria-hidden="true">
+                <span class="pin-browser__dots"><span></span><span></span><span></span></span>
+                <span class="pin-browser__url">github.com/rohith-jp/NOVA</span>
+              </div>
+              <div class="work-media work-media--mock pin-card__media">
+                <img src="/wp-content/uploads/projects/nova.svg" width="800" height="500"
+                  alt="NOVA bilingual voice and AI workflow assistant interface" loading="lazy" decoding="async">
+                <span class="pin-card__badge">Voice AI · Assistant</span>
+              </div>
+            </div>
+            <div class="pin-laptop__base" aria-hidden="true"></div>
+          </div>
+          <div class="pin-card__meta">
+            <span class="pin-card__num">02</span>
+            <div class="pin-card__info">
+              <h3 class="pin-card__title">NOVA</h3>
+              <p class="pin-card__cat">Artificial Intelligence / Assistant</p>
+              <p class="pin-card__desc">Personal AI assistant supporting natural conversations, voice interaction,
+                desktop workflow assistance, and bilingual Tamil &amp; English support.</p>
+              <div class="pin-card__details">
+                <span><strong>Problem:</strong> Desktop assistants rarely combine bilingual voice interaction with developer workflow APIs.</span>
+                <span><strong>Contribution:</strong> Integrated Gemini, Groq, ElevenLabs, Supabase, Upstash Redis, and Express 5 service routes.</span>
+              </div>
+              <div class="pin-card__stack" aria-label="Technologies used">
+                <span>Python</span><span>Node.js</span><span>Express 5</span><span>Gemini</span><span>Groq</span><span>Supabase</span>
+              </div>
+              <div class="pin-card__actions">
+                <a class="pin-card__btn pin-card__btn--primary" href="https://github.com/rohith-jp/NOVA" target="_blank" rel="noopener">GitHub →</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="pin-card" data-cats="all ai">
+          <div class="pin-laptop">
+            <div class="pin-browser">
+              <div class="pin-browser__bar" aria-hidden="true">
+                <span class="pin-browser__dots"><span></span><span></span><span></span></span>
+                <span class="pin-browser__url">team-zyntrix · career-trial-lab</span>
+              </div>
+              <div class="work-media work-media--mock pin-card__media">
+                <img src="/wp-content/uploads/projects/career-trial-lab.svg" width="800" height="500"
+                  alt="Career Trial Lab AI career exploration and suitability preview" loading="lazy" decoding="async">
+                <span class="pin-card__badge">Team Zyntrix</span>
+              </div>
+            </div>
+            <div class="pin-laptop__base" aria-hidden="true"></div>
+          </div>
+          <div class="pin-card__meta">
+            <span class="pin-card__num">03</span>
+            <div class="pin-card__info">
+              <h3 class="pin-card__title">Career Trial Lab</h3>
+              <p class="pin-card__cat">AI / Career Technology</p>
+              <p class="pin-card__desc">Try a Career Before You Choose It — an AI-powered career exploration and
+                family decision-support platform with suitability insights.</p>
+              <div class="pin-card__details">
+                <span><strong>Problem:</strong> Students commit to degrees without practical exposure or clear family alignment.</span>
+                <span><strong>Contribution:</strong> Designed guided role-trial flows, suitability scoring concepts, and team architecture.</span>
+              </div>
+              <div class="pin-card__stack" aria-label="Technologies used">
+                <span>AI/ML</span><span>Web Platform</span><span>Decision Support</span>
+              </div>
+              <div class="pin-card__actions">
+                <a class="pin-card__btn" href="https://www.linkedin.com/in/rohith-j-p-987a86381/" target="_blank" rel="noopener">LinkedIn Highlights →</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="pin-card" data-cats="all fullstack">
+          <div class="pin-laptop">
+            <div class="pin-browser">
+              <div class="pin-browser__bar" aria-hidden="true">
+                <span class="pin-browser__dots"><span></span><span></span><span></span></span>
+                <span class="pin-browser__url">perfect-xerox.vercel.app</span>
+              </div>
+              <div class="work-media work-media--mock pin-card__media">
+                <img src="/wp-content/uploads/projects/perfect-xerox.svg" width="800" height="500"
+                  alt="Perfect-Xerox digital print platform preview" loading="lazy" decoding="async">
+                <span class="pin-card__badge">Live on Vercel</span>
+              </div>
+            </div>
+            <div class="pin-laptop__base" aria-hidden="true"></div>
+          </div>
+          <div class="pin-card__meta">
+            <span class="pin-card__num">04</span>
+            <div class="pin-card__info">
+              <h3 class="pin-card__title">Perfect-Xerox</h3>
+              <p class="pin-card__cat">Full-Stack Web Platform</p>
+              <p class="pin-card__desc">Full-stack digital platform for a Xerox and printing business improving online
+                service discovery and customer experience.</p>
+              <div class="pin-card__details">
+                <span><strong>Problem:</strong> Local print shops lack structured online service catalogs and digital inquiry intake.</span>
+                <span><strong>Contribution:</strong> Engineered the React + Vite frontend, Express API endpoints, and Prisma/PostgreSQL schema.</span>
+              </div>
+              <div class="pin-card__stack" aria-label="Technologies used">
+                <span>React</span><span>Vite</span><span>Node.js</span><span>Express</span><span>Prisma</span><span>PostgreSQL</span>
+              </div>
+              <div class="pin-card__actions">
+                <a class="pin-card__btn pin-card__btn--primary" href="https://perfect-xerox.vercel.app/#home" target="_blank" rel="noopener">Live Demo →</a>
+                <a class="pin-card__btn" href="https://github.com/rohith-jp" target="_blank" rel="noopener">GitHub →</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="pin-card" data-cats="all ai cyber">
+          <div class="pin-laptop">
+            <div class="pin-browser">
+              <div class="pin-browser__bar" aria-hidden="true">
+                <span class="pin-browser__dots"><span></span><span></span><span></span></span>
+                <span class="pin-browser__url">iste-hackathon-2026 · top-15</span>
+              </div>
+              <div class="work-media work-media--mock pin-card__media">
+                <img src="/wp-content/uploads/projects/suraksha-ai.svg" width="800" height="500"
+                  alt="SurakshaAI cyber fraud awareness and reporting portal preview" loading="lazy" decoding="async">
+                <span class="pin-card__badge">Top 15 · ISTE 2026</span>
+              </div>
+            </div>
+            <div class="pin-laptop__base" aria-hidden="true"></div>
+          </div>
+          <div class="pin-card__meta">
+            <span class="pin-card__num">05</span>
+            <div class="pin-card__info">
+              <h3 class="pin-card__title">SurakshaAI</h3>
+              <p class="pin-card__cat">Artificial Intelligence / Cybersecurity</p>
+              <p class="pin-card__desc">Smart Cyber Fraud Awareness &amp; Reporting Portal selected among the Top 15
+                teams at ISTE Hackathon 2026 with incubation support.</p>
+              <div class="pin-card__details">
+                <span><strong>Problem:</strong> Victims struggle to identify digital scams early and navigate cybercrime reporting steps.</span>
+                <span><strong>Contribution:</strong> Co-built AI fraud triage workflows and guided incident-reporting UX for rapid response.</span>
+              </div>
+              <div class="pin-card__stack" aria-label="Technologies used">
+                <span>AI/ML</span><span>Cybersecurity</span><span>Web Portal</span>
+              </div>
+              <div class="pin-card__actions">
+                <a class="pin-card__btn" href="https://www.linkedin.com/in/rohith-j-p-987a86381/" target="_blank" rel="noopener">Incubation Details →</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="pin-card" data-cats="all ai python">
+          <div class="pin-laptop">
+            <div class="pin-browser">
+              <div class="pin-browser__bar" aria-hidden="true">
+                <span class="pin-browser__dots"><span></span><span></span><span></span></span>
+                <span class="pin-browser__url">github.com/rohith-jp · commhub-ai</span>
+              </div>
+              <div class="work-media work-media--mock pin-card__media">
+                <img src="/wp-content/uploads/projects/commhub-ai.svg" width="800" height="500"
+                  alt="CommHub AI communication workflow interface preview" loading="lazy" decoding="async">
+                <span class="pin-card__badge">AI · Communication</span>
+              </div>
+            </div>
+            <div class="pin-laptop__base" aria-hidden="true"></div>
+          </div>
+          <div class="pin-card__meta">
+            <span class="pin-card__num">06</span>
+            <div class="pin-card__info">
+              <h3 class="pin-card__title">CommHub AI</h3>
+              <p class="pin-card__cat">Artificial Intelligence / Communication</p>
+              <p class="pin-card__desc">AI-powered communication project exploring intelligent digital interactions and
+                streamlined message workflows.</p>
+              <div class="pin-card__details">
+                <span><strong>Problem:</strong> High-volume digital messages bury action items and slow response workflows.</span>
+                <span><strong>Contribution:</strong> Built AI-assisted message triage and structured reply workflow prototypes.</span>
+              </div>
+              <div class="pin-card__stack" aria-label="Technologies used">
+                <span>Python</span><span>AI/ML</span><span>Automation</span>
+              </div>
+              <div class="pin-card__actions">
+                <a class="pin-card__btn pin-card__btn--primary" href="https://github.com/rohith-jp" target="_blank" rel="noopener">GitHub Profile →</a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="pin-more-strip">
+        <strong>Additional Builds:</strong>
+        <span>File Organiser (Python)</span> ·
+        <span>Hangman Game (Python)</span> ·
+        <span>Basic Chatbox (Python)</span> ·
+        <span>ISTE Easwari Student Chapter Website (Technical Team Contribution)</span>
+      </div>
+    </section>
+
+    <!-- PROCESS STRIP: LEARN · BUILD · INNOVATE -->
+    <section class="pin-process" aria-label="The way I work">
+      <div class="pin-process__step">
+        <div class="pin-process__head">
+          <span class="pin-process__num">01 · LEARN</span>
+          <span class="pin-process__icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span>
+        </div>
+        <h3>DSA, Programming &amp; Fundamentals</h3>
+        <p>Master CS fundamentals—DSA, OOP, Linux, networking, and continuous problem solving—while studying real-world challenges.</p>
+      </div>
+      <div class="pin-process__step">
+        <div class="pin-process__head">
+          <span class="pin-process__num">02 · BUILD</span>
+          <span class="pin-process__icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>
+        </div>
+        <h3>Full-Stack &amp; Real-World Projects</h3>
+        <p>Architect and ship responsive full-stack web platforms using TypeScript, React, Next.js, Node.js, Express, and PostgreSQL.</p>
+      </div>
+      <div class="pin-process__step">
+        <div class="pin-process__head">
+          <span class="pin-process__num">03 · INNOVATE</span>
+          <span class="pin-process__icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4"/><path d="m16.2 7.8 2.9-2.9"/><path d="M18 12h4"/><path d="m16.2 16.2 2.9 2.9"/><path d="M12 18v4"/><path d="m4.9 19.1 2.9-2.9"/><path d="M2 12h4"/><path d="m4.9 4.9 2.9 2.9"/></svg></span>
+        </div>
+        <h3>AI, Automation &amp; Emerging Tech</h3>
+        <p>Combine AI/ML, voice assistants, and cybersecurity in internships, student chapters, and national hackathons to create impact.</p>
+      </div>
+    </section>
+
+    <!-- 3-COLUMN BENTO: Education & Skills | Experience & Leadership | Quote & Achievements -->
+    <section class="pin-bento">
+      <div class="pin-bento__col" id="skills">
+        <h2 class="pin-bento__h2"><a href="/en/skills/">Education &amp; Skills →</a></h2>
+
+        <p class="pin-subhead">Education</p>
+        <div class="pin-edu-item">
+          <div>
+            <h3>B.E. – Computer Science &amp; Engineering</h3>
+            <p>Easwari Engineering College (SRM Group) · Second Year · CGPA: 8.663</p>
+          </div>
+          <span class="pin-edu-year">2025 – 2029</span>
+        </div>
+
+        <p class="pin-subhead">Core Stack Visuals</p>
+        <div class="pin-tech-grid" aria-label="Core technology stack">
+          <div class="pin-tech-tile">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="2.2"/><ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(30 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(-30 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(90 12 12)"/></svg>
+            <span>React / JS</span>
+          </div>
+          <div class="pin-tech-tile">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="14" y1="4" x2="10" y2="20"/></svg>
+            <span>Python / C++</span>
+          </div>
+          <div class="pin-tech-tile">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><polygon points="12 2 20 6.5 20 17.5 12 22 4 17.5 4 6.5 12 2"/><path d="M12 22V12"/><path d="m20 6.5-8 5.5-8-5.5"/></svg>
+            <span>Node.js</span>
+          </div>
+          <div class="pin-tech-tile">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg>
+            <span>Mongo / SQL</span>
+          </div>
+          <div class="pin-tech-tile">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="10" r="1.5"/><circle cx="15" cy="10" r="1.5"/><path d="M9 15h6"/></svg>
+            <span>AI / ML</span>
+          </div>
+          <div class="pin-tech-tile">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="8" r="2.5"/><circle cx="6" cy="18" r="2.5"/><path d="M6 8.5v7"/><path d="M8.5 6H15a3 3 0 0 1 3 3"/></svg>
+            <span>Git / GitHub</span>
+          </div>
+        </div>
+
+        <p class="pin-subhead">Technical Skills</p>
+        <div class="pin-pills">
+          <span class="pin-pill">C</span><span class="pin-pill">C++</span><span class="pin-pill">Python</span>
+          <span class="pin-pill">JavaScript</span><span class="pin-pill">TypeScript</span>
+          <span class="pin-pill">HTML5</span><span class="pin-pill">CSS3</span><span class="pin-pill">React.js</span>
+          <span class="pin-pill">Next.js</span><span class="pin-pill">Tailwind CSS</span>
+          <span class="pin-pill">Node.js</span><span class="pin-pill">Express.js</span>
+          <span class="pin-pill">MongoDB</span><span class="pin-pill">PostgreSQL</span><span
+            class="pin-pill">Supabase</span>
+          <span class="pin-pill">Artificial Intelligence</span><span class="pin-pill">ML Fundamentals</span>
+          <span class="pin-pill">DSA</span><span class="pin-pill">OOP</span><span class="pin-pill">Linux</span>
+          <span class="pin-pill">Cybersecurity</span><span class="pin-pill">Networking</span>
+          <span class="pin-pill">Git &amp; GitHub</span><span class="pin-pill">VS Code</span>
+          <span class="pin-pill">Postman</span><span class="pin-pill">Vercel</span>
+        </div>
+
+        <p class="pin-subhead">Certifications</p>
+        <ul class="pin-certs">
+          <li><strong>Cisco Networking Academy:</strong> Endpoint Security, Introduction to Modern AI, Security &amp;
+            Connectivity, HTML Essentials</li>
+          <li><strong>Microsoft:</strong> Concept of Cybersecurity, Design a Dream Destination with AI</li>
+          <li><strong>NPTEL:</strong> The Joy of Computing Using Python, Enhancing Soft Skills</li>
+          <li><strong>CodeTantra &amp; Cursa:</strong> Data Structures Using C · Basic Commands in Linux</li>
+          <li><strong>MongoDB:</strong> MongoDB Basics for Students, AI Data Strategy with MongoDB, AI &amp; Innovation
+          </li>
+        </ul>
+      </div>
+
+      <div class="pin-bento__col" id="profil">
+        <h2 class="pin-bento__h2"><a href="/en/profile/">Experience &amp; Leadership →</a></h2>
+        <ol class="pin-timeline">
+          <li class="pin-timeline__item">
+            <span class="pin-timeline__num">01</span>
+            <span class="pin-timeline__icon" aria-hidden="true">◈</span>
+            <div class="pin-timeline__body">
+              <h3>1M1B – IBM SkillsBuild &amp; AICTE</h3>
+              <p class="pin-timeline__role">AI for Sustainability Virtual Intern · May 2026 (6 Weeks)</p>
+              <p class="pin-timeline__desc">Selected for virtual internship focused on AI for Sustainability,
+                responsible innovation, sustainable development, and project execution.</p>
+            </div>
+          </li>
+          <li class="pin-timeline__item">
+            <span class="pin-timeline__num">02</span>
+            <span class="pin-timeline__icon" aria-hidden="true">⌘</span>
+            <div class="pin-timeline__body">
+              <h3>Tamizhan Skills – RISE 4.0</h3>
+              <p class="pin-timeline__role">Full-Stack Intern &amp; Project Lead · March 2026</p>
+              <p class="pin-timeline__desc">Led a small team building a Real-Time Chat Application—coordinating
+                development, design, implementation, and testing.</p>
+            </div>
+          </li>
+          <li class="pin-timeline__item">
+            <span class="pin-timeline__num">03</span>
+            <span class="pin-timeline__icon" aria-hidden="true">&lt;/&gt;</span>
+            <div class="pin-timeline__body">
+              <h3>Thiranex</h3>
+              <p class="pin-timeline__role">Full-Stack Development Intern · September 2026</p>
+              <p class="pin-timeline__desc">Participated in a Full-Stack Development Internship focused on practical web
+                application development.</p>
+            </div>
+          </li>
+          <li class="pin-timeline__item">
+            <span class="pin-timeline__num">04</span>
+            <span class="pin-timeline__icon" aria-hidden="true">✓</span>
+            <div class="pin-timeline__body">
+              <h3>CodeAlpha</h3>
+              <p class="pin-timeline__role">Intern</p>
+              <p class="pin-timeline__desc">Successfully completed all assigned internship projects.</p>
+            </div>
+          </li>
+          <li class="pin-timeline__item">
+            <span class="pin-timeline__num">05</span>
+            <span class="pin-timeline__icon" aria-hidden="true">✦</span>
+            <div class="pin-timeline__body">
+              <h3>ISTE Easwari Student Chapter</h3>
+              <p class="pin-timeline__role">Technical Team Member</p>
+              <p class="pin-timeline__desc">Contributed to the student chapter website through frontend development and
+                technical collaboration.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="pin-bento__col pin-quote-col">
+        <div>
+          <span class="pin-quote__mark" aria-hidden="true">“</span>
+          <p class="pin-quote__text">I believe in learning by building, experimenting, collaborating, and continuously
+            improving—with the goal of becoming a skilled Software &amp; AI Engineer.</p>
+          <p class="pin-quote__sig">Rohith JP</p>
+        </div>
+
+        <div class="pin-achievements">
+          <p class="pin-subhead">Achievements &amp; Hackathons</p>
+          <ul>
+            <li><strong>Selection &amp; Incubation:</strong> ISTE Hackathon 2026 Top 15 Team &amp; Incubation Support
+              (SurakshaAI)</li>
+            <li><strong>Participation:</strong> Smart India Hackathon 2026 (Team Zyntrix)</li>
+            <li><strong>Submission:</strong> Hack2Skill Startup Buildathon 2026 Idea Submission</li>
+            <li><strong>Contributions:</strong> ISTE Easwari Chapter website &amp; multiple completed internships</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT BAND: 3D envelope + links + quick message -->
+    <section class="pin-contact-band" id="contact" aria-labelledby="pin-contact-title">
+      <div>
+        <div class="pin-contact-head">
+          <div class="pin-envelope-3d" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect width="20" height="16" x="2" y="4" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+          </div>
+          <div>
+            <p class="pin-subhead">Get in Touch</p>
+            <h2 id="pin-contact-title">Let's build something impactful together</h2>
+          </div>
+        </div>
+        <p>Open to software engineering internships, AI &amp; full-stack collaborations, and innovative technology
+          projects. Reach out directly or visit the dedicated <a class="link" href="/en/contact/">Contact page</a>.</p>
+        <div class="pin-contact-band__actions">
+          <a class="btn ink-btn" href="/en/contact/"><span class="ink-btn__label">Open Contact Page</span><span
+              class="ink-btn__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 7h10v10" />
+                <path d="M7 17 17 7" />
+              </svg></span></a>
+          <a class="link" href="mailto:rohithprakash0996@gmail.com">rohithprakash0996@gmail.com</a>
+          <button class="pin-copy-btn" id="pin-copy-email" type="button">Copy Email</button>
+        </div>
+        <div class="pin-contact-links">
+          <a href="https://github.com/rohith-jp" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/rohith-j-p-987a86381/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://leetcode.com/u/Rohith_JP/" target="_blank" rel="noopener">LeetCode</a>
+          <a href="/en/profile/">Profile &amp; CV</a>
+        </div>
+      </div>
+      <form class="pin-msg-form" id="pin-contact-form" aria-label="Quick message form">
+        <input id="pin-msg-name" type="text" placeholder="Your name" required maxlength="80">
+        <input id="pin-msg-email" type="email" placeholder="Your email" required maxlength="160">
+        <textarea id="pin-msg-body" rows="3" placeholder="What would you like to collaborate on?" required
+          maxlength="2000"></textarea>
+        <button class="btn btn--sm ink-btn" type="submit"><span class="ink-btn__label">Send Message</span></button>
+        <p class="pin-msg-form__status" id="pin-msg-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__brand">
+        <div class="site-footer__id">
+          <a class="site-footer__logo" href="/" aria-label="ROHITH.JP, home"><svg viewBox="0 0 80 89" fill="none"
+              xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path
+                d="M34.03 48.77C35.82 48.34 37.17 47.83 38.04 47.25C38.53 46.93 38.87 46.59 39.06 46.23C39.26 45.86 39.31 45.47 39.2 45.04C39.05 44.44 38.68 43.68 37.77 43.51C36.74 43.32 35.27 43.92 33.5 45.25C30.37 47.6 28.82 48.57 27.56 49.08C28.08 49.15 28.75 49.2 29.54 49.21C30.67 49.24 32.37 49.16 34.02 48.77H34.03Z"
+                fill="currentColor" />
+              <path
+                d="M18.08 60.91H17.95H16.91V66.78H18.08C19.44 66.7 20.69 65.41 20.69 63.84C20.69 62.27 19.44 60.98 18.08 60.91Z"
+                fill="currentColor" />
+              <path
+                d="M58.11 5.22C57.94 5.29 57.75 5.37 57.56 5.45C56.2 6.01 54.66 6.65 52.35 7.2C48.94 8 44.64 8.39 39.19 8.39C33.21 8.39 30.82 8.83 28.05 10.44C27.63 10.68 24 12.95 24.46 18.47C24.6 20.16 25.13 21.95 25.88 23.25C26.35 24.07 27.35 25.41 28.65 25.26C34.67 24.56 41.59 23.47 47.32 20.65C54.12 17.3 57.74 12.11 58.1 5.22H58.11ZM30.58 22.34C30.68 22.84 30.82 23.33 31 23.79C31.04 23.89 31.04 24.01 31 24.11C30.96 24.21 30.88 24.29 30.78 24.34C30.68 24.38 30.56 24.38 30.46 24.34C30.36 24.3 30.27 24.22 30.23 24.12C30 23.6 29.84 23.07 29.71 22.52C28.97 19.51 29.82 15.9 32.39 13.9C38.77 10 45.85 14.11 51.82 11.15C52.29 10.92 52.73 10.65 53.15 10.34C53.19 10.31 53.25 10.29 53.3 10.3C53.35 10.3 53.4 10.33 53.44 10.38C53.47 10.42 53.49 10.48 53.48 10.53C53.48 10.58 53.45 10.63 53.4 10.67C52.98 11.02 52.52 11.33 52.05 11.59C45.9 14.92 38.29 11.23 33.02 14.67C30.77 16.43 29.98 19.52 30.56 22.32L30.58 22.34ZM41.04 16.87C40.44 16.96 39.82 17.06 39.28 17.22C37.64 17.61 36.37 18.96 36.87 20.57C36.96 20.94 37.11 21.31 37.29 21.66C37.34 21.76 37.35 21.87 37.32 21.98C37.29 22.09 37.21 22.18 37.12 22.23C37.03 22.28 36.91 22.29 36.8 22.26C36.69 22.23 36.6 22.15 36.55 22.05C36.34 21.65 36.16 21.22 36.05 20.77C35.81 19.84 35.94 18.7 36.59 17.9C37.23 17.09 38.15 16.68 39.05 16.42C39.68 16.25 40.3 16.15 40.92 16.05C46.03 15.26 51.68 15.04 55.47 11.41C55.75 11.11 56.01 10.79 56.24 10.44C56.26 10.4 56.3 10.38 56.34 10.37C56.38 10.37 56.43 10.37 56.47 10.39C56.51 10.41 56.53 10.45 56.54 10.49C56.55 10.53 56.54 10.58 56.52 10.62C56.3 11 56.05 11.35 55.77 11.69C51.96 15.75 46.1 16.11 41.04 16.89V16.87Z"
+                fill="currentColor" />
+              <path
+                d="M36.32 37.03C36.37 36.59 36.33 35.37 36.24 35.07C36.11 34.65 35.82 34.28 35.36 33.99C34.46 33.4 32.56 33.23 29.99 33.16C29.65 33.16 29.27 33.14 28.87 33.14C27.29 33.14 25.36 33.3 24.56 34.31C24.01 35.01 23.82 36.49 24.1 38.08C24.38 39.7 25.05 41.05 25.81 41.53C28.91 43.48 32.54 42.74 34.38 41.06C35.25 40.26 36.06 39.35 36.32 37.03Z"
+                fill="currentColor" />
+              <path
+                d="M55.91 38.09C56.18 36.5 56 35.02 55.45 34.32C54.65 33.3 52.72 33.15 51.13 33.15C50.73 33.15 50.35 33.16 50.02 33.17C47.45 33.24 45.55 33.4 44.65 33.99C44.19 34.29 43.89 34.65 43.77 35.08C43.68 35.38 43.64 36.6 43.69 37.04C43.95 39.37 44.76 40.28 45.63 41.08C47.47 42.77 51.1 43.5 54.2 41.55C54.96 41.07 55.63 39.72 55.91 38.1V38.09Z"
+                fill="currentColor" />
+              <path
+                d="M42.6 43.48C42.47 43.48 42.34 43.49 42.21 43.51C41.3 43.68 40.93 44.43 40.78 45.04C40.67 45.47 40.72 45.86 40.92 46.23C41.11 46.59 41.46 46.93 41.94 47.25C42.81 47.83 44.16 48.34 45.96 48.77C47.61 49.17 49.3 49.22 50.44 49.21C51.23 49.2 51.9 49.15 52.42 49.08C51.17 48.57 49.62 47.6 46.48 45.25C44.92 44.08 43.59 43.48 42.6 43.48Z"
+                fill="currentColor" />
+              <path
+                d="M63.8 10.7H59.6C58.38 14.52 56.04 17.73 52.59 20.29V30.95C54.66 31.03 57.48 31.18 58.77 31.33C59.44 31.41 59.93 32 59.89 32.7L59.84 33.56C59.81 34.03 59.56 34.49 59.07 34.91C58.8 35.14 58.64 35.49 58.57 35.96C58.44 36.94 57.66 41.9 55.37 43.39C54.65 43.86 53.69 44.24 52.59 44.47V46.46C53.21 46.79 53.69 46.97 54.16 47.1C55.03 47.34 55.67 48.1 55.74 49C55.82 49.98 55.21 50.88 54.28 51.19C53.45 51.46 52.02 51.64 50.47 51.67C50.35 51.67 50.23 51.67 50.1 51.67C48.84 51.67 47.1 51.57 45.38 51.15C43.28 50.64 41.72 50.03 40.59 49.29C40.39 49.16 40.21 49.01 40.04 48.85C39.83 49 39.6 49.14 39.38 49.29C38.25 50.03 36.69 50.64 34.59 51.15C32.87 51.57 31.13 51.67 29.87 51.67C29.74 51.67 29.62 51.67 29.5 51.67C27.95 51.65 26.53 51.47 25.69 51.2C24.75 50.89 24.15 49.99 24.23 49.01C24.3 48.11 24.93 47.35 25.8 47.11C26.28 46.98 26.76 46.8 27.38 46.47V44.51C26.27 44.28 25.33 43.88 24.6 43.4C22.31 41.91 21.53 36.95 21.4 35.97C21.34 35.51 21.17 35.16 20.9 34.92C20.41 34.5 20.16 34.05 20.13 33.57L20.08 32.71C20.04 32.01 20.52 31.42 21.2 31.34C22.48 31.19 25.31 31.04 27.38 30.96V27.58C25.98 27.23 24.72 26.17 23.74 24.47C22.81 22.85 22.18 20.74 22 18.68C21.72 15.28 22.74 12.59 24.16 10.71H16.16C10.76 10.71 6.37 15.09 6.37 20.5V68.11C6.37 73.51 10.75 77.9 16.16 77.9H63.77C69.17 77.9 73.56 73.52 73.56 68.11V20.49C73.56 15.09 69.18 10.7 63.77 10.7H63.8ZM17.63 70.13H17.33H14.05C14 70.13 13.97 70.09 13.97 70.05V57.62C13.97 57.62 14.01 57.54 14.05 57.54H17.63C20.76 57.72 23.62 60.47 23.62 63.84C23.62 67.21 20.76 69.96 17.63 70.13ZM28.66 65.52C27.73 65.52 26.98 64.77 26.98 63.84C26.98 62.91 27.73 62.16 28.66 62.16C29.59 62.16 30.34 62.91 30.34 63.84C30.34 64.77 29.59 65.52 28.66 65.52ZM46.18 70.14H43.42C43.42 70.14 43.35 70.12 43.34 70.08L40.08 60.46C40.05 60.39 39.95 60.38 39.92 60.46L38.34 64.69C38.34 64.69 38.34 64.76 38.36 64.78L40.25 66.61C40.31 66.67 40.26 66.76 40.18 66.75L37.96 66.54C37.96 66.54 37.89 66.56 37.87 66.6L36.65 70.08C36.65 70.08 36.61 70.14 36.57 70.14H33.81C33.75 70.14 33.71 70.08 33.73 70.03L37.87 57.6C37.87 57.6 37.91 57.54 37.95 57.54H42.03C42.03 57.54 42.1 57.56 42.11 57.6L46.25 70.03C46.27 70.08 46.23 70.14 46.17 70.14H46.18ZM51.34 65.52C50.41 65.52 49.66 64.77 49.66 63.84C49.66 62.91 50.41 62.16 51.34 62.16C52.27 62.16 53.02 62.91 53.02 63.84C53.02 64.77 52.27 65.52 51.34 65.52ZM60.04 70.13H59.74H56.46C56.41 70.13 56.38 70.09 56.38 70.05V57.62C56.38 57.62 56.42 57.54 56.46 57.54H60.04C63.17 57.72 66.03 60.47 66.03 63.84C66.03 67.21 63.17 69.96 60.04 70.13Z"
+                fill="currentColor" />
+              <path
+                d="M60.49 60.91H60.36H59.32V66.79H60.49C61.85 66.71 63.1 65.42 63.1 63.85C63.1 62.28 61.85 60.99 60.49 60.92V60.91Z"
+                fill="currentColor" />
+            </svg></a>
+          <p class="site-footer__line">ROHITH.JP · Rohith Jayaprakash</p>
+        </div>
+        <div class="site-footer__reach">
+          <a class="site-footer__mail link" href="mailto:rohithprakash0996@gmail.com">rohithprakash0996@gmail.com</a>
+          <ul class="site-footer__social" aria-label="Social media">
+            <li><a href="https://github.com/rohith-jp" target="_blank" rel="noopener"
+                aria-label="Rohith JP on GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                </svg></a></li>
+            <li><a href="https://www.linkedin.com/in/rohith-j-p-987a86381/" target="_blank" rel="noopener"
+                aria-label="Rohith JP on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                </svg></a></li>
+            <li><a href="https://leetcode.com/u/Rohith_JP/" target="_blank" rel="noopener"
+                aria-label="Rohith JP on LeetCode"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z" />
+                </svg></a></li>
+          </ul>
+        </div>
+      </div>
+      <nav class="site-footer__nav" aria-label="Footer navigation">
+        <div class="site-footer__col">
+          <p class="site-footer__label">PAGES</p>
+          <ul>
+            <li><a href="/en/portfolio/">Projects</a></li>
+            <li><a href="/en/profile/">Profile</a></li>
+            <li><a href="/en/skills/">Skills</a></li>
+            <li><a href="/en/contact/">Contact</a></li>
+          </ul>
+        </div>
+        <div class="site-footer__col">
+          <p class="site-footer__label">PROFILES</p>
+          <ul>
+            <li><a href="https://github.com/rohith-jp" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/rohith-j-p-987a86381/" target="_blank" rel="noopener">LinkedIn</a>
+            </li>
+            <li><a href="https://leetcode.com/u/Rohith_JP/" target="_blank" rel="noopener">LeetCode</a></li>
+            <li><a href="https://perfect-xerox.vercel.app/#home" target="_blank" rel="noopener">Perfect-Xerox</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="site-footer__legal">
+      <ul class="site-footer__small">
+        <li>© 2026 ROHITH.JP</li>
+        <li><a href="/en/profile/">Profile</a></li>
+        <li><a href="/en/contact/">Contact</a></li>
+      </ul>
+      <a class="site-footer__credit link" href="https://github.com/rohith-jp" target="_blank" rel="noopener">Rohith
+        Jayaprakash · Easwari Engineering College</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // Mobile menu
+      const burger = document.getElementById('pin-burger');
+      const menu = document.getElementById('menu');
+      if (burger && menu) {
+        burger.addEventListener('click', () => {
+          const open = menu.hasAttribute('hidden');
+          if (open) {
+            menu.removeAttribute('hidden');
+            burger.setAttribute('aria-expanded', 'true');
+          } else {
+            menu.setAttribute('hidden', '');
+            burger.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      // Scroll progress bar
+      const progress = document.getElementById('pin-progress');
+      if (progress) {
+        const updateProgress = () => {
+          const doc = document.documentElement;
+          const max = Math.max(1, doc.scrollHeight - window.innerHeight);
+          progress.style.width = ((window.scrollY / max) * 100).toFixed(2) + '%';
+        };
+        window.addEventListener('scroll', updateProgress, { passive: true });
+        updateProgress();
+      }
+
+      // Smooth 2D GPU-composited Hero Parallax (zero 3D flicker)
+      if (!reduced) {
+        const hero = document.querySelector('.pin-hero');
+        const center = document.querySelector('.pin-hero__center');
+        const planes = hero ? Array.from(hero.querySelectorAll('.scene .plane[data-depth]')) : [];
+        if (hero && planes.length) {
+          let tx = 0, ty = 0, cx = 0, cy = 0;
+          hero.addEventListener('pointermove', (e) => {
+            const r = hero.getBoundingClientRect();
+            tx = ((e.clientX - r.left) / r.width - 0.5) * 2;
+            ty = ((e.clientY - r.top) / r.height - 0.5) * 2;
+          }, { passive: true });
+          hero.addEventListener('pointerleave', () => { tx = 0; ty = 0; });
+
+          const tick = (now) => {
+            const t = now * 0.0008;
+            cx += (tx - cx) * 0.06;
+            cy += (ty - cy) * 0.06;
+            const sy = Math.min(window.scrollY * 0.08, 48);
+            const driftX = Math.sin(t) * 0.25;
+            const driftY = Math.cos(t * 0.8) * 0.18;
+
+            for (let i = 0; i < planes.length; i++) {
+              const p = planes[i];
+              const d = parseFloat(p.dataset.depth || '10');
+              const px = (-(cx + driftX) * d * 0.65).toFixed(1);
+              const py = (-(cy + driftY) * d * 0.35 - sy * (d / 36)).toFixed(1);
+              p.style.transform = `translate3d(${px}px, ${py}px, 0)`;
+            }
+            if (center) {
+              const sx = ((cx + driftX) * 8).toFixed(1);
+              const sy2 = ((cy + driftY) * 4 + Math.sin(t * 1.4) * 3).toFixed(1);
+              center.style.transform = `translate3d(calc(-50% + ${sx}px), ${sy2}px, 0)`;
+            }
+            requestAnimationFrame(tick);
+          };
+          requestAnimationFrame(tick);
+        }
+
+        // Drifting ink/blossom petals
+        const leavesHost = document.getElementById('pin-leaves');
+        if (leavesHost) {
+          const count = 12;
+          const leaves = [];
+          for (let i = 0; i < count; i++) {
+            const el = document.createElement('span');
+            el.className = 'pin-leaf';
+            leavesHost.appendChild(el);
+            leaves.push({
+              el,
+              x: Math.random() * window.innerWidth,
+              y: Math.random() * window.innerHeight,
+              vx: -0.35 - Math.random() * 0.45,
+              vy: 0.45 + Math.random() * 0.55,
+              rot: Math.random() * 360,
+              vr: (Math.random() - 0.5) * 1.4,
+              sway: Math.random() * Math.PI * 2,
+              scale: 0.7 + Math.random() * 0.65
+            });
+          }
+          const animLeaves = () => {
+            const w = window.innerWidth;
+            const h = window.innerHeight;
+            for (let i = 0; i < leaves.length; i++) {
+              const lf = leaves[i];
+              lf.sway += 0.02;
+              lf.x += lf.vx + Math.sin(lf.sway) * 0.35;
+              lf.y += lf.vy;
+              lf.rot += lf.vr;
+              if (lf.y > h + 30) { lf.y = -25; lf.x = Math.random() * (w + 120); }
+              if (lf.x < -40) { lf.x = w + 20; }
+              lf.el.style.transform = `translate3d(${lf.x.toFixed(1)}px, ${lf.y.toFixed(1)}px, 0) rotate(${lf.rot.toFixed(1)}deg) scale(${lf.scale.toFixed(2)})`;
+            }
+            requestAnimationFrame(animLeaves);
+          };
+          requestAnimationFrame(animLeaves);
+        }
+      }
+
+      // Scroll reveal animations
+      const revealEls = document.querySelectorAll('.pin-route-card, .pin-card, .pin-process__step, .pin-bento__col, .pin-contact-band');
+      if ('IntersectionObserver' in window && !reduced) {
+        revealEls.forEach((el, idx) => {
+          el.classList.add('pin-rv');
+          el.style.transitionDelay = ((idx % 3) * 60) + 'ms';
+        });
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-in');
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        revealEls.forEach((el) => io.observe(el));
+      }
+
+      // Animated stat counters
+      if (!reduced) {
+        document.querySelectorAll('.pin-stats__num').forEach((el) => {
+          const raw = el.textContent.trim();
+          const target = parseFloat(raw);
+          const decimals = (raw.split('.')[1] || '').length;
+          if (isNaN(target)) return;
+          const dur = 900;
+          const start = performance.now();
+          const step = (now) => {
+            const p = Math.min(1, (now - start) / dur);
+            const eased = 1 - Math.pow(1 - p, 3);
+            el.textContent = (target * eased).toFixed(decimals);
+            if (p < 1) requestAnimationFrame(step);
+            else el.textContent = raw;
+          };
+          requestAnimationFrame(step);
+        });
+      }
+
+      // Interactive project category filter
+      const btns = document.querySelectorAll('.pin-filter__btn');
+      const cards = document.querySelectorAll('.pin-card[data-cats]');
+      btns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const f = btn.dataset.filter;
+          btns.forEach((b) => b.classList.toggle('is-active', b === btn));
+          cards.forEach((c) => {
+            const cats = (c.dataset.cats || '').split(' ');
+            c.classList.toggle('is-hidden', f !== 'all' && !cats.includes(f));
+          });
+        });
+      });
+
+      // Interactive skill pills
+      document.querySelectorAll('.pin-pill').forEach((pill) => {
+        pill.setAttribute('role', 'button');
+        pill.setAttribute('tabindex', '0');
+        pill.setAttribute('aria-pressed', 'false');
+        const toggle = () => {
+          const active = pill.classList.toggle('is-selected');
+          pill.setAttribute('aria-pressed', active ? 'true' : 'false');
+        };
+        pill.addEventListener('click', toggle);
+        pill.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); }
+        });
+      });
+
+      // Subtle 3D perspective tilt on cards (desktop fine pointer only, reduced-motion safe)
+      if (!reduced && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+        document.querySelectorAll('.pin-card, .pin-route-card, .pin-process__step').forEach((card) => {
+          card.addEventListener('pointermove', (e) => {
+            const r = card.getBoundingClientRect();
+            const x = ((e.clientX - r.left) / r.width - 0.5) * 2;
+            const y = ((e.clientY - r.top) / r.height - 0.5) * 2;
+            card.style.transform = `perspective(900px) rotateX(${(-y * 3.5).toFixed(2)}deg) rotateY(${(x * 3.5).toFixed(2)}deg) translateY(-2px)`;
+          }, { passive: true });
+          card.addEventListener('pointerleave', () => {
+            card.style.transform = '';
+          });
+        });
+      }
+
+      // Copy email button
+      const copyBtn = document.getElementById('pin-copy-email');
+      if (copyBtn && navigator.clipboard) {
+        copyBtn.addEventListener('click', async () => {
+          try {
+            await navigator.clipboard.writeText('rohithprakash0996@gmail.com');
+            copyBtn.textContent = 'Copied!';
+            setTimeout(() => { copyBtn.textContent = 'Copy Email'; }, 2000);
+          } catch { }
+        });
+      }
+
+      // Quick contact form -> mailto
+      const form = document.getElementById('pin-contact-form');
+      const status = document.getElementById('pin-msg-status');
+      if (form && status) {
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = document.getElementById('pin-msg-name').value.trim();
+          const email = document.getElementById('pin-msg-email').value.trim();
+          const msg = document.getElementById('pin-msg-body').value.trim();
+          const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
+          const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${msg}`);
+          window.location.href = `mailto:rohithprakash0996@gmail.com?subject=${subject}&body=${body}`;
+          status.textContent = 'Opening your email client to send directly to rohithprakash0996@gmail.com.';
+        });
+      }
+    })();
+  </script>
+</body>
+
+</html>

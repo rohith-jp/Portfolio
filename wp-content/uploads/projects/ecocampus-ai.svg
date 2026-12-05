@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#f5f4f0"/>
+  <rect x="0" y="0" width="180" height="500" fill="#18181b"/>
+  <text x="24" y="42" fill="#f5f4f0" font-family="system-ui,sans-serif" font-size="16" font-weight="700">EcoCampus AI</text>
+  <rect x="20" y="72" width="140" height="32" rx="6" fill="#c94a38"/>
+  <text x="34" y="93" fill="#ffffff" font-family="system-ui,sans-serif" font-size="12" font-weight="600">Overview</text>
+  <text x="34" y="130" fill="#a1a1aa" font-family="system-ui,sans-serif" font-size="12">Carbon &amp; Energy</text>
+  <text x="34" y="162" fill="#a1a1aa" font-family="system-ui,sans-serif" font-size="12">Water &amp; Waste</text>
+  <text x="34" y="194" fill="#a1a1aa" font-family="system-ui,sans-serif" font-size="12">AI Advisor</text>
+  <text x="34" y="226" fill="#a1a1aa" font-family="system-ui,sans-serif" font-size="12">SDG Reports</text>
+
+  <text x="210" y="44" fill="#18181b" font-family="system-ui,sans-serif" font-size="20" font-weight="700">Campus Sustainability Analytics</text>
+  <rect x="650" y="22" width="120" height="28" rx="14" fill="#e8e5dd"/>
+  <text x="672" y="40" fill="#27272a" font-family="system-ui,sans-serif" font-size="11" font-weight="600">SDG 11 · 12 · 13</text>
+
+  <rect x="210" y="70" width="175" height="92" rx="10" fill="#ffffff" stroke="#dcd8ce"/>
+  <text x="226" y="96" fill="#71717a" font-family="system-ui,sans-serif" font-size="11" font-weight="600">CARBON FOOTPRINT</text>
+  <text x="226" y="128" fill="#18181b" font-family="system-ui,sans-serif" font-size="24" font-weight="700">142.4 tCO2</text>
+  <text x="226" y="148" fill="#15803d" font-family="system-ui,sans-serif" font-size="11">-12.4% vs last term</text>
+
+  <rect x="403" y="70" width="175" height="92" rx="10" fill="#ffffff" stroke="#dcd8ce"/>
+  <text x="419" y="96" fill="#71717a" font-family="system-ui,sans-serif" font-size="11" font-weight="600">ENERGY USAGE</text>
+  <text x="419" y="128" fill="#18181b" font-family="system-ui,sans-serif" font-size="24" font-weight="700">38.6 MWh</text>
+  <text x="419" y="148" fill="#c94a38" font-family="system-ui,sans-serif" font-size="11">Solar offset: 34%</text>
+
+  <rect x="596" y="70" width="174" height="92" rx="10" fill="#ffffff" stroke="#dcd8ce"/>
+  <text x="612" y="96" fill="#71717a" font-family="system-ui,sans-serif" font-size="11" font-weight="600">WASTE DIVERTED</text>
+  <text x="612" y="128" fill="#18181b" font-family="system-ui,sans-serif" font-size="24" font-weight="700">74.2%</text>
+  <text x="612" y="148" fill="#15803d" font-family="system-ui,sans-serif" font-size="11">Recycled &amp; Compost</text>
+
+  <rect x="210" y="182" width="368" height="288" rx="10" fill="#ffffff" stroke="#dcd8ce"/>
+  <text x="228" y="210" fill="#18181b" font-family="system-ui,sans-serif" font-size="14" font-weight="700">Monthly Resource Trend (Recharts)</text>
+  <line x1="236" y1="420" x2="554" y2="420" stroke="#e4e4e7" stroke-width="1.5"/>
+  <rect x="252" y="300" width="28" height="120" rx="4" fill="#c94a38" opacity="0.85"/>
+  <rect x="302" y="275" width="28" height="145" rx="4" fill="#18181b" opacity="0.85"/>
+  <rect x="352" y="320" width="28" height="100" rx="4" fill="#c94a38" opacity="0.85"/>
+  <rect x="402" y="255" width="28" height="165" rx="4" fill="#18181b" opacity="0.85"/>
+  <rect x="452" y="285" width="28" height="135" rx="4" fill="#c94a38" opacity="0.85"/>
+  <rect x="502" y="240" width="28" height="180" rx="4" fill="#15803d" opacity="0.85"/>
+
+  <rect x="596" y="182" width="174" height="288" rx="10" fill="#ffffff" stroke="#dcd8ce"/>
+  <text x="612" y="210" fill="#18181b" font-family="system-ui,sans-serif" font-size="14" font-weight="700">AI Insights</text>
+  <rect x="612" y="228" width="142" height="68" rx="8" fill="#f5f4f0"/>
+  <text x="622" y="248" fill="#18181b" font-family="system-ui,sans-serif" font-size="11" font-weight="600">HVAC Schedule</text>
+  <text x="622" y="266" fill="#52525b" font-family="system-ui,sans-serif" font-size="10">Shift Block-B off-peak</text>
+  <text x="622" y="282" fill="#c94a38" font-family="system-ui,sans-serif" font-size="10">Est. -8.2% kWh</text>
+  <rect x="612" y="308" width="142" height="68" rx="8" fill="#f5f4f0"/>
+  <text x="622" y="328" fill="#18181b" font-family="system-ui,sans-serif" font-size="11" font-weight="600">Role Dashboards</text>
+  <text x="622" y="346" fill="#52525b" font-family="system-ui,sans-serif" font-size="10">Admin · Faculty · Student</text>
+  <text x="622" y="362" fill="#15803d" font-family="system-ui,sans-serif" font-size="10">PDF / XLSX Export</text>
+</svg>

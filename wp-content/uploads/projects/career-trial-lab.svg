@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#f5f4f0"/>
+  <rect x="28" y="24" width="744" height="56" rx="12" fill="#ffffff" stroke="#dcd8ce"/>
+  <text x="50" y="58" fill="#18181b" font-family="system-ui,sans-serif" font-size="18" font-weight="700">Career Trial Lab</text>
+  <rect x="614" y="38" width="136" height="28" rx="14" fill="#18181b"/>
+  <text x="636" y="56" fill="#ffffff" font-family="system-ui,sans-serif" font-size="11" font-weight="600">Team Zyntrix</text>
+
+  <rect x="28" y="98" width="440" height="176" rx="12" fill="#ffffff" stroke="#dcd8ce"/>
+  <text x="50" y="132" fill="#c94a38" font-family="system-ui,sans-serif" font-size="11" font-weight="700">TRY A CAREER BEFORE YOU CHOOSE IT</text>
+  <text x="50" y="166" fill="#18181b" font-family="system-ui,sans-serif" font-size="22" font-weight="700">AI Career Exploration &amp;</text>
+  <text x="50" y="194" fill="#18181b" font-family="system-ui,sans-serif" font-size="22" font-weight="700">Suitability Insights</text>
+  <text x="50" y="232" fill="#52525b" font-family="system-ui,sans-serif" font-size="13">Guided role simulations &amp; family decision support</text>
+
+  <rect x="488" y="98" width="284" height="176" rx="12" fill="#18181b"/>
+  <text x="512" y="132" fill="#f29b8e" font-family="system-ui,sans-serif" font-size="11" font-weight="700">SUITABILITY MATRIX</text>
+  <text x="512" y="170" fill="#ffffff" font-family="system-ui,sans-serif" font-size="32" font-weight="700">92% Match</text>
+  <rect x="512" y="192" width="236" height="10" rx="5" fill="#2e2e38"/>
+  <rect x="512" y="192" width="212" height="10" rx="5" fill="#c94a38"/>
+  <text x="512" y="232" fill="#d4d4d8" font-family="system-ui,sans-serif" font-size="12">Software Engineering · AI Track</text>
+
+  <rect x="28" y="294" width="236" height="176" rx="12" fill="#ffffff" stroke="#dcd8ce"/>
+  <text x="48" y="330" fill="#18181b" font-family="system-ui,sans-serif" font-size="14" font-weight="700">1. Hands-on Trial</text>
+  <text x="48" y="356" fill="#52525b" font-family="system-ui,sans-serif" font-size="12">Interactive day-in-the-life</text>
+  <text x="48" y="376" fill="#52525b" font-family="system-ui,sans-serif" font-size="12">scenario tasks for students.</text>
+
+  <rect x="282" y="294" width="236" height="176" rx="12" fill="#ffffff" stroke="#dcd8ce"/>
+  <text x="302" y="330" fill="#18181b" font-family="system-ui,sans-serif" font-size="14" font-weight="700">2. AI Readiness Score</text>
+  <text x="302" y="356" fill="#52525b" font-family="system-ui,sans-serif" font-size="12">Skill gap analysis and</text>
+  <text x="302" y="376" fill="#52525b" font-family="system-ui,sans-serif" font-size="12">personalized learning path.</text>
+
+  <rect x="536" y="294" width="236" height="176" rx="12" fill="#ffffff" stroke="#dcd8ce"/>
+  <text x="556" y="330" fill="#18181b" font-family="system-ui,sans-serif" font-size="14" font-weight="700">3. Family Alignment</text>
+  <text x="556" y="356" fill="#52525b" font-family="system-ui,sans-serif" font-size="12">Clear career ROI &amp; growth</text>
+  <text x="556" y="376" fill="#52525b" font-family="system-ui,sans-serif" font-size="12">insights for parents.</text>
+</svg>
